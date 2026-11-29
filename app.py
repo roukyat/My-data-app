@@ -90,6 +90,14 @@ hr {{ border-color: {MARRON_CLAIR}; }}
 
 [data-testid="stSlider"] p, [data-testid="stSlider"] span, [data-testid="stSlider"] div {{ color: {MARINE}; }}
 [data-testid="stThumbValue"] {{ color: {MARINE}; font-weight: 600; }}
+/* Texte des boutons */
+[data-testid="stMain"] .stButton > button p,
+[data-testid="stMain"] .stDownloadButton > button p,
+[data-testid="stMain"] .stLinkButton > a p {{ color: {CREME}; }}
+[data-testid="stMain"] .stButton > button:hover p,
+[data-testid="stMain"] .stDownloadButton > button:hover p,
+[data-testid="stMain"] .stLinkButton > a:hover p {{ color: {MARINE}; }}
+[data-testid="stMain"] .stButton > button[kind="primary"] p {{ color: {MARINE}; }}
 </style>
 """, unsafe_allow_html=True)
 
