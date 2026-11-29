@@ -19,21 +19,21 @@ import pdfplumber
 from bs4 import BeautifulSoup as bs
 from requests import get
 
-# ============================================================================ 1. RÉGLAGES
-DOSSIER = Path(__file__).resolve().parent          # le dossier du projet : tout est ici
-DB_PATH = DOSSIER / "mes_donnees.db"
-DOSSIER_BULLETINS = DOSSIER / "Bulletin"           # contient bulletin2020/ et Bulletin2021/
 
-# source -> (nom de la table, nom du fichier CSV nettoyé, titre affiché)
+DOSSIER = Path(__file__).resolve().parent          
+DB_PATH = DOSSIER / "mes_donnees.db"
+DOSSIER_BULLETINS = DOSSIER / "Bulletin"           
+
+
 SOURCES = {
     "livres": "Books to Scrape",
     "voitures": "Gaaraas (voitures)",
     "motos": "Dakar-Auto (motos et scooters)",
     "climat": "Bulletins météo ANACIM",
 }
-MAX_PAGES = {"livres": 50, "voitures": 13, "motos": 55}   # pages réelles de chaque site
+MAX_PAGES = {"livres": 50, "voitures": 13, "motos": 55}  
 
-# entête : présente le programme comme un navigateur (certains sites refusent les robots)
+
 entete = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -42,7 +42,6 @@ def texte(balise):
     return balise.text.strip() if balise is not None else None
 
 
-# ============================================================================ 2. SCRAPING DES SITES
 def scrape_books(nb_pages=100):
     """Récupère les données des livres sur les pages du catalogue et renvoie un DataFrame."""
     df = pd.DataFrame()
@@ -250,7 +249,7 @@ def scrape_motos(nb_pages=100):
     return df
 
 
-# ============================================================================ 3. BULLETINS PDF
+
 def scrape_bulletins(dossier=DOSSIER_BULLETINS, page_tableau=8):
     """Lit le tableau de la page 8 de chaque bulletin PDF et renvoie un DataFrame.
     L'année est lue dans le nom du dossier, le mois dans le nom du fichier."""
@@ -288,8 +287,7 @@ def scrape_bulletins(dossier=DOSSIER_BULLETINS, page_tableau=8):
     return df
 
 
-# ============================================================================ 4. NETTOYAGE
-# Chaque fonction reprend, dans l'ordre, les cellules de nettoyage du notebook.
+
 def nettoyer_livres(df_livres):
     df_livres = df_livres.copy()
     # prix et taxe : '51.77' et '£0.00' -> nombres
@@ -300,7 +298,7 @@ def nettoyer_livres(df_livres):
     df_livres['number_product'] = df_livres['number_product'].astype('int')
     df_livres['nb_reviews'] = df_livres['nb_reviews'].astype('int')
 
-    # 'Three' -> 3
+    
     df_livres['note'] = df_livres['note'].replace({'One': '1', 'Two': '2', 'Three': '3',
                                                    'Four': '4', 'Five': '5'}).astype('int')
 
@@ -317,7 +315,7 @@ def nettoyer_voitures(df_voitures):
     sans_annee = ~df_voitures['title'].str[:4].str.isnumeric().fillna(False).astype(bool)
     df_voitures.loc[sans_annee, 'title'] = '0 ' + df_voitures['title']
 
-    # '2010 Dacia Sandero' -> 3 colonnes
+
     df_voitures[['year', 'brand', 'model']] = df_voitures['title'].str.split(' ', n=2, expand=True)
 
     # Land Rover est une marque en deux mots
@@ -325,7 +323,7 @@ def nettoyer_voitures(df_voitures):
     df_voitures.loc[land, 'brand'] = 'Land Rover'
     df_voitures.loc[land, 'model'] = df_voitures['model'].str.replace('Rover ', '', n=1, regex=False)
 
-    # 'CFA 2 200 000' et '160 000 km' -> nombres ('Négociable' devient une valeur manquante)
+  
     for col in ['price', 'mileage']:
         chiffres = (df_voitures[col].str.replace('CFA', '', regex=False).str.replace('km', '', regex=False)
                     .str.replace(' ', '', regex=False).str.replace('\xa0', '', regex=False).str.strip())
@@ -333,7 +331,7 @@ def nettoyer_voitures(df_voitures):
 
     df_voitures['year'] = df_voitures['year'].astype('int')
 
-    # 0 = non renseigné, puis médiane comme dans le cours
+
     for col in ['year', 'mileage']:
         df_voitures[col] = df_voitures[col].replace(0, float('nan'))
     for col in ['year', 'price', 'mileage']:
@@ -354,13 +352,13 @@ def nettoyer_motos(df_motos, seuil_prix=50000):
     df_motos['brand'] = mots.str[0].str.upper()
     df_motos['model'] = mots.str[1:-1].str.join(' ')
 
-    # le site écrit 0 quand l'année est inconnue : on la laisse vide
+    
     df_motos['year'] = pd.to_numeric(df_motos['year'], errors='coerce').replace(0, float('nan'))
 
-    # '3 700 000 F CFA' -> 3700000 (on garde seulement les chiffres ; 'NC' devient une valeur manquante)
+    
     df_motos['price'] = pd.to_numeric(df_motos['price'].str.replace(r'\D', '', regex=True), errors='coerce')
 
-    # un prix sous le seuil n'est pas un vrai prix : médiane du même type (Motos ou Scooters)
+    
     df_motos.loc[df_motos['price'] < seuil_prix, 'price'] = float('nan')
     mediane_type = df_motos.groupby('type')['price'].transform('median')
     df_motos['price'] = df_motos['price'].fillna(mediane_type).fillna(df_motos['price'].median()).astype('int')
@@ -368,7 +366,7 @@ def nettoyer_motos(df_motos, seuil_prix=50000):
     df_motos['photos'] = pd.to_numeric(df_motos['photos'], errors='coerce').fillna(0).astype('int')
     df_motos['district'] = df_motos['district'].str.replace(',', '', regex=False).str.title()
 
-    # plus de la moitié des kilométrages sont vides : on supprime la colonne
+    
     return df_motos.drop(columns=['km', 'title'])
 
 
@@ -403,14 +401,13 @@ NETTOYAGE = {"livres": nettoyer_livres, "voitures": nettoyer_voitures,
 SCRAPERS = {"livres": scrape_books, "voitures": scrape_cars, "motos": scrape_motos}
 
 
-# ============================================================================ 5. BASE DE DONNÉES SQLITE
 TABLES = ["livres", "voitures", "motos", "climat"]
 
 
 def ecrire_table(df, table):
     """Remplace la table `table` de mes_donnees.db par le DataFrame df (comme dans le notebook)."""
     connexion = sqlite3.connect(DB_PATH)
-    if table == "voitures":      # table créée à la main avec CREATE TABLE puis INSERT (comme dans le cours)
+    if table == "voitures":      
         curseur = connexion.cursor()
         curseur.execute('DROP TABLE IF EXISTS voitures')
         curseur.execute('''CREATE TABLE voitures (price INTEGER, mileage INTEGER, gearbox TEXT, region TEXT,

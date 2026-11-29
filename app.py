@@ -21,7 +21,7 @@ MARRON = "#b08968"
 MARRON_CLAIR = "#d9c2a3"
 CREME = "#f6f0e6"
 CREME_FONCE = "#ebe1d1"
-PALETTE = [MARINE, MARRON, "#0d1931", "#8a6a4d", "#141c2b", MARRON_CLAIR, "#3b4a6b", "#c9a77c"]
+PALETTE = [MARINE, "#8b5e34", "#3d5a99", "#b08968", "#5b6b8c", "#6b4423", "#2b3f6b", "#a47c4f"]
 
 st.markdown(f"""
 <style>
@@ -73,18 +73,40 @@ div[data-testid="stAlert"] {{ background: {CREME_FONCE}; color: {MARINE}; border
 div[data-testid="stExpander"] {{ background: transparent; border: 1px solid {MARRON_CLAIR}; border-radius: 0; }}
 div[data-testid="stDataFrame"] {{ border: 1px solid {MARRON_CLAIR}; }}
 hr {{ border-color: {MARRON_CLAIR}; }}
+
+/* Lisibilité : texte foncé partout dans la zone principale */
+[data-testid="stMain"] p, [data-testid="stMain"] li, [data-testid="stMain"] label,
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p,
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {{ color: {MARINE}; }}
+[data-testid="stMain"] details summary, [data-testid="stMain"] details summary * {{ color: {MARINE}; }}
+.stTabs [data-baseweb="tab"], .stTabs [data-baseweb="tab"] p {{ color: {MARINE}; opacity: 1; }}
+
+[data-baseweb="select"] > div {{ background: #ffffff; border: 1px solid {MARRON}; border-radius: 0; }}
+[data-baseweb="select"] * {{ color: {MARINE}; }}
+[data-baseweb="tag"] {{ background: {MARINE}; border-radius: 0; }}
+[data-baseweb="tag"] * {{ color: {CREME}; }}
+[data-baseweb="popover"] li, [data-baseweb="popover"] ul {{ background: #ffffff; color: {MARINE}; }}
+[data-baseweb="popover"] li:hover {{ background: {CREME_FONCE}; }}
+
+[data-testid="stSlider"] p, [data-testid="stSlider"] span, [data-testid="stSlider"] div {{ color: {MARINE}; }}
+[data-testid="stThumbValue"] {{ color: {MARINE}; font-weight: 600; }}
 </style>
 """, unsafe_allow_html=True)
 
 
 
 def graphique(fig):
-    fig.update_layout(template="plotly_white", paper_bgcolor=CREME, plot_bgcolor=CREME,
-                      colorway=PALETTE, font=dict(family="Segoe UI, Helvetica, Arial, sans-serif", color=MARINE),
+    fig.update_layout(template="plotly_white", paper_bgcolor="#ffffff", plot_bgcolor="#ffffff",
+                      colorway=PALETTE, font=dict(family="Segoe UI, Helvetica, Arial, sans-serif", color=MARINE, size=13),
                       title_font=dict(family="Georgia, serif", size=16, color=MARINE),
+                      legend=dict(font=dict(color=MARINE), title_font=dict(color=MARINE)),
+                      hoverlabel=dict(bgcolor="#ffffff", font=dict(color=MARINE)),
+                      coloraxis_colorbar=dict(tickfont=dict(color=MARINE), title_font=dict(color=MARINE)),
                       margin=dict(l=20, r=20, t=60, b=20))
-    fig.update_xaxes(gridcolor=CREME_FONCE, linecolor=MARINE)
-    fig.update_yaxes(gridcolor=CREME_FONCE, linecolor=MARINE)
+    fig.update_xaxes(gridcolor=CREME_FONCE, linecolor=MARINE, tickfont=dict(color=MARINE),
+                     title_font=dict(color=MARINE))
+    fig.update_yaxes(gridcolor=CREME_FONCE, linecolor=MARINE, tickfont=dict(color=MARINE),
+                     title_font=dict(color=MARINE))
     try:
         st.plotly_chart(fig, width="stretch")
     except TypeError:                      # anciennes versions de Streamlit
@@ -374,12 +396,12 @@ def dashboard():
             else:
                 moy = f.groupby("periode")[mesure].mean().reset_index()
                 graphique(px.line(moy, x="periode", y=mesure, markers=True,
-                                  title=f"{MESURES[mesure]} — moyenne des stations par mois",
+                                  title=f"{MESURES[mesure]} : moyenne des stations par mois",
                                   labels={mesure: "°C", "periode": "Mois"}))
                 g1, g2 = st.columns(2)
                 with g1:
                     piv = f.pivot_table(index="station", columns="periode", values=mesure)
-                    graphique(px.imshow(piv, aspect="auto", color_continuous_scale=[CREME, MARRON_CLAIR, MARRON, MARINE],
+                    graphique(px.imshow(piv, aspect="auto", color_continuous_scale=["#f1e6d3", "#c9a77c", "#7a5230", MARINE],
                                         title=f"{MESURES[mesure]} par station et par mois"))
                 with g2:
                     par = f.groupby("station")[mesure].mean().sort_values().reset_index()
@@ -416,6 +438,6 @@ def evaluation():
 PAGES = {"Accueil": accueil, "Scraper": scraper, "Télécharger": telecharger,
          "Dashboard": dashboard, "Évaluation": evaluation}
 
-st.sidebar.title("Data Collection")
+st.sidebar.title("MY DATA APP")
 choix = st.sidebar.radio("Navigation", list(PAGES), label_visibility="collapsed")
 PAGES[choix]()
