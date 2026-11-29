@@ -1,0 +1,5 @@
+{"_id":"gaaraas","startUrl":["https://www.gaaraas.com/fr/users/dakar-auto?page=[1-13]"],"selectors":[
+{"id":"annonce","type":"SelectorElement","parentSelectors":["_root"],"selector":"a[href*='/vehicle_listings/']","multiple":true,"delay":0},
+{"id":"texte_brut","type":"SelectorText","parentSelectors":["annonce"],"selector":"_parent_","multiple":false,"regex":"","delay":0},
+{"id":"lien","type":"SelectorElementAttribute","parentSelectors":["annonce"],"selector":"_parent_","multiple":false,"extractAttribute":"href","delay":0}
+]}

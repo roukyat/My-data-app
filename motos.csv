@@ -1,0 +1,1079 @@
+type,state,price,district,city,photos,ref,year,brand,model
+Scooters,Occasion,3700000,Virage,Dakar,9,Ref. 140010,2024.0,HONDA,X-ADV
+Motos,Occasion,900000,Guédiawaye,Dakar,3,Ref. 139931,2010.0,HONDA,SH
+Motos,Occasion,1500000,Parcelles Assainies,Dakar,2,Ref. 139922,2007.0,HONDA,CBF
+Motos,Occasion,620000,Rufisque,Dakar,4,Ref. 139902,2023.0,SYM,125S
+Scooters,Occasion,4300000,Vdn,Dakar,5,Ref. 139869,2023.0,YAMAHA,TMax
+Motos,Occasion,800000,Sicap Baobab,Dakar,4,Ref. 139807,2025.0,YAMAHA,X-Max
+Motos,Occasion,810000,Cambérène,Dakar,2,Ref. 139806,2021.0,HONDA,X-ADV
+Motos,Occasion,220000,Vdn,Dakar,1,Ref. 139757,2025.0,KTM,jakarta
+Motos,Neuf,950000,Sicap Sacré Coeur,Dakar,3,Ref. 138849,2025.0,YAMAHA,Tricker
+Motos,Occasion,1800000,Saint-Louis,Saint-Louis,5,Ref. 138026,2017.0,YAMAHA,MT
+Motos,Occasion,580000,Médina,Dakar,3,Ref. 139511,2024.0,HAOUJU,Haouju
+Motos,Occasion,600000,Mermoz Sacré-Coeur,Dakar,1,Ref. 139515,2023.0,SUZUKI,Address
+Motos,Occasion,2150000,Ouest Foire,Dakar,7,Ref. 139534,2017.0,YAMAHA,Tracer
+Motos,Occasion,400000,Mbao,Dakar,6,Ref. 139577,2022.0,PIAGGIO,Liberty
+Motos,Occasion,3900000,Plateau,Dakar,4,Ref. 139594,2018.0,HONDA,XRV Africa Twin
+Motos,Occasion,1100000,Almadies,Dakar,3,Ref. 139604,2003.0,HONDA,CB Hornet
+Motos,Occasion,1350000,Point-E,Dakar,6,Ref. 139679,2018.0,HONDA,SH
+Scooters,Occasion,300000,Sicap Liberté,Dakar,3,Ref. 139706,2006.0,YAMAHA,Majesty
+Motos,Occasion,3900000,Ouakam,Dakar,7,Ref. 139327,2020.0,YAMAHA,TMax
+Scooters,Neuf,1200000,Yoff,Dakar,5,Ref. 139325,2020.0,YAMAHA,X-Max
+Motos,Occasion,1150000,Grand-Dakar,Dakar,3,Ref. 139317,2014.0,HONDA,CBF
+Scooters,Occasion,490000,Parcelles Assainies,Dakar,2,Ref. 139278,2012.0,PIAGGIO,Xevo
+Scooters,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 139255,2018.0,APRILIA,Mojito
+Motos,Occasion,4900000,Sicap Liberté,Dakar,3,Ref. 139244,2019.0,BMW,GS
+Motos,Occasion,2500000,Sicap Liberté,Dakar,3,Ref. 139245,2021.0,BMW,GS
+Motos,Occasion,7900000,Sicap Liberté,Dakar,4,Ref. 139247,2024.0,DUCATI,999
+Motos,Occasion,4900000,Sicap Liberté,Dakar,4,Ref. 139246,2023.0,BMW,R
+Motos,Occasion,6900000,Sicap Liberté,Dakar,4,Ref. 139248,2023.0,BMW,GS
+Motos,Occasion,5500000,Sicap Liberté,Dakar,4,Ref. 139126,2022.0,BMW,GS
+Motos,Neuf,3500000,Sicap Liberté,Dakar,4,Ref. 139127,2020.0,BMW,F
+Motos,Occasion,2500000,Sicap Liberté,Dakar,4,Ref. 139132,2017.0,DUCATI,Scrambler
+Motos,Occasion,4900000,Sicap Liberté,Dakar,4,Ref. 139160,2023.0,BMW,F
+Motos,Occasion,3900000,Sicap Liberté,Dakar,5,Ref. 139062,2023.0,HONDA,NSS Forza
+Motos,Occasion,5900000,Sicap Liberté,Dakar,4,Ref. 139065,2023.0,BMW,S
+Motos,Occasion,5900000,Sicap Liberté,Dakar,4,Ref. 139066,2020.0,BMW,GS
+Motos,Occasion,5500000,Sicap Liberté,Dakar,6,Ref. 139067,2020.0,BMW,GS
+Motos,Occasion,5900000,Sicap Liberté,Dakar,4,Ref. 139069,2023.0,BMW,S
+Motos,Occasion,2500000,Sicap Liberté,Dakar,4,Ref. 139070,2021.0,BMW,GS
+Motos,Occasion,5900000,Sicap Liberté,Dakar,4,Ref. 139071,2023.0,BMW,S
+Motos,Neuf,1600000,Hann Bel-Air,Dakar,6,Ref. 139028,2016.0,BEVERLY,350i
+Scooters,Occasion,375000,Sicap Liberté,Dakar,4,Ref. 139043,2016.0,HONDA,SH
+Scooters,Occasion,1900000,Plateau,Dakar,1,Ref. 138966,2023.0,HONDA,SH
+Scooters,Occasion,650000,Mbao,Dakar,6,Ref. 138983,2019.0,HONDA,PCX
+Motos,Occasion,350000,Point-E,Dakar,1,Ref. 138883,2021.0,KTM,jakarta
+Motos,Occasion,1400000,Guédiawaye,Dakar,4,Ref. 138870,2015.0,KTM,SX
+Scooters,Occasion,2350000,Vdn,Dakar,4,Ref. 138797,2012.0,YAMAHA,TMax
+Scooters,Occasion,2300000,Vdn,Dakar,6,Ref. 138800,2012.0,YAMAHA,TMax
+Scooters,Occasion,2350000,Vdn,Dakar,7,Ref. 138801,2012.0,YAMAHA,TMax
+Scooters,Occasion,320000,Hann Maristes,Dakar,0,Ref. 138717,2020.0,PIAGGIO,Liberty
+Scooters,Neuf,350000,Scat Urbam,Dakar,6,Ref. 138623,2022.0,PEUGEOT,Tweet
+Scooters,Occasion,400000,Sipres,Dakar,1,Ref. 138598,2020.0,KYMCO,Mxer
+Motos,Occasion,450000,Hann Bel-Air,Dakar,3,Ref. 138592,2017.0,KYMCO,People
+Motos,Occasion,400000,Ouest Foire,Dakar,5,Ref. 138510,2011.0,PIAGGIO,Beverly
+Motos,Neuf,550000,Kaolack,Kaolack,4,Ref. 138498,2009.0,PIAGGIO,Carnaby
+Scooters,Occasion,1800000,Mamelles,Dakar,10,Ref. 138452,2021.0,KYMCO,Xciting
+Motos,Neuf,1850000,Thiaroye,Dakar,1,Ref. 138437,2013.0,KTM,SMR
+Motos,Occasion,350000,Point-E,Dakar,1,Ref. 138362,2023.0,KTM,jakarta
+Scooters,Occasion,380000,Hann Maristes,Dakar,6,Ref. 138373,2021.0,KYMCO,Agility
+Scooters,Occasion,600000,Keur Massar,Dakar,4,Ref. 138317,2019.0,KYMCO,Agility
+Motos,Occasion,1600000,Sicap Sacré Coeur,Dakar,3,Ref. 138267,2000.0,TRIUMPH,Sprint
+Motos,Occasion,1200000,Sicap Sacré Coeur,Dakar,5,Ref. 138268,1994.0,SUZUKI,GSX-F
+Motos,Neuf,3500000,Keur Massar,Dakar,2,Ref. 138206,2015.0,BMW,GS
+Motos,Occasion,750000,Biscuiterie,Dakar,2,Ref. 138200,2019.0,PEUGEOT,Scoot
+Scooters,Occasion,700000,Sicap Liberté,Dakar,5,Ref. 138190,2006.0,YAMAHA,X-Max
+Motos,Occasion,1300000,Nord Foire,Dakar,7,Ref. 138179,2021.0,SUZUKI,Burgman
+Motos,Occasion,1900000,Liberté 6 Extension,Dakar,9,Ref. 138154,2021.0,KYMCO,Xciting
+Motos,Occasion,3600000,Plateau,Dakar,4,Ref. 138100,2018.0,HONDA,XRV Africa Twin
+Motos,Neuf,2500000,Golf,Dakar,5,Ref. 138098,2019.0,YAMAHA,MT-09-TRACER
+Motos,Occasion,2400000,Golf,Dakar,2,Ref. 138099,2019.0,YAMAHA,TMax
+Scooters,Occasion,350000,Plateau,Dakar,4,Ref. 137293,2018.0,PIAGGIO,Zip
+Motos,Occasion,800000,Cambérène,Dakar,2,Ref. 138059,2016.0,HONDA,NSS Forza
+Scooters,Occasion,1800000,Pikine Nord,Dakar,1,Ref. 138048,2012.0,YAMAHA,TMax
+Motos,Neuf,2500000,Saint-Louis,Saint-Louis,7,Ref. 138025,2018.0,YAMAHA,MT
+Motos,Occasion,4500000,Hann Maristes,Dakar,3,Ref. 137997,2021.0,YAMAHA,TMax
+Motos,Occasion,350000,Gueule-Tapée Fass Colobane,Dakar,6,Ref. 137959,2022.0,SUZUKI,UC-Epicuro
+Scooters,Occasion,175000,Guédiawaye,Dakar,2,Ref. 137884,2017.0,KYMCO,Dink
+Motos,Occasion,1500000,Hann Maristes,Dakar,9,Ref. 137885,2018.0,KAWASAKI,Ninja
+Motos,Occasion,3500000,Parcelles Assainies,Dakar,5,Ref. 137869,2021.0,HONDA,CB
+Scooters,Occasion,14000000,Guédiawaye,Dakar,3,Ref. 137870,2018.0,PIAGGIO,Beverly
+Motos,Occasion,600000,Keur Massar,Dakar,4,Ref. 137871,2020.0,YAMAHA,X-Max
+Scooters,Neuf,1600000,Mamelles,Dakar,6,Ref. 137855,2020.0,YAMAHA,X-Max
+Scooters,Occasion,1500000,Gueule-Tapée Fass Colobane,Dakar,8,Ref. 137789,2018.0,PIAGGIO,Beverly
+Motos,Occasion,1400000,Guédiawaye,Dakar,3,Ref. 137791,2008.0,YAMAHA,TMax
+Scooters,Occasion,1600000,Liberté 6 Extension,Dakar,6,Ref. 137774,2018.0,YAMAHA,X-Max
+Motos,Occasion,330000,Cité Keur Gorgui,Dakar,5,Ref. 137775,2010.0,PIAGGIO,Liberty
+Motos,Occasion,450000,Guédiawaye,Dakar,3,Ref. 137776,2017.0,PIAGGIO,Xevo
+Motos,Occasion,550000,Ouakam,Dakar,3,Ref. 137724,2012.0,HONDA,SH
+Motos,Occasion,4300000,Hann Maristes,Dakar,5,Ref. 137627,2021.0,KTM,Super Adventure
+Scooters,Occasion,390000,Mermoz Sacré-Coeur,Dakar,6,Ref. 137624,2011.0,YAMAHA,DT
+Motos,Occasion,900000,Mbacke,Diourbel,5,Ref. 137614,2021.0,YAMAHA,X-City
+Scooters,Occasion,250000,Yeumbeul Nord,Dakar,5,Ref. 137584,2016.0,BEVERLY,350i
+Motos,Occasion,1000000,Sicap Dieuppeul,Dakar,5,Ref. 137581,2016.0,YAMAHA,X-Max
+Scooters,Occasion,280000,Ziguinchor,Ziguinchor,3,Ref. 137536,2017.0,PIAGGIO,Zip
+Scooters,Occasion,1200000,Amitié,Dakar,3,Ref. 137494,2019.0,YAMAHA,X-Max
+Scooters,Occasion,480000,Rufisque,Dakar,9,Ref. 137491,2015.0,HONDA,SH
+Motos,Occasion,3500000,Cité Avion,Dakar,4,Ref. 137492,2015.0,BMW,GS
+Scooters,Occasion,700000,Tivaouane Peulh,Dakar,3,Ref. 137490,2016.0,HONDA,SH
+Scooters,Occasion,600000,Grand-Yoff,Dakar,3,Ref. 137398,2018.0,PIAGGIO,Liberty
+Scooters,Occasion,650000,Patte D'Oie,Dakar,3,Ref. 137374,2005.0,APRILIA,Moto
+Scooters,Occasion,650000,Thiès,Thiès,4,Ref. 137373,2010.0,KYMCO,Scout
+Motos,Occasion,1730000,Fann,Dakar,6,Ref. 137357,2021.0,YAMAHA,MT
+Motos,Occasion,2200000,Fann,Dakar,5,Ref. 137358,2021.0,HONDA,CB
+Motos,Occasion,2850000,Fann,Dakar,6,Ref. 137359,2022.0,KTM,Duke
+Scooters,Occasion,550000,Mermoz Sacré-Coeur,Dakar,6,Ref. 137276,2020.0,HONDA,SH
+Scooters,Occasion,1100000,Plateau,Dakar,1,Ref. 137277,2018.0,HONDA,PCX
+Scooters,Occasion,2000000,Cité Keur Gorgui,Dakar,3,Ref. 137279,2018.0,HONDA,CB
+Scooters,Occasion,2700000,Almadies,Dakar,3,Ref. 137278,2021.0,KAWASAKI,Versys
+Scooters,Occasion,700000,Zone Industrielle,Dakar,4,Ref. 137280,2006.0,YAMAHA,X-Max
+Scooters,Occasion,250000,Mermoz Sacré-Coeur,Dakar,4,Ref. 137281,2005.0,APRILIA,RS
+Scooters,Neuf,350000,Mermoz Sacré-Coeur,Dakar,9,Ref. 137282,2021.0,GILERA,runner fx
+Scooters,Neuf,300000,Mermoz Sacré-Coeur,Dakar,6,Ref. 137283,2020.0,PIAGGIO,NRG
+Motos,Occasion,1100000,Almadies,Dakar,4,Ref. 137228,2018.0,PIAGGIO,runner
+Scooters,Occasion,1350000,Fann,Dakar,6,Ref. 137229,2022.0,HONDA,CB
+Motos,Occasion,2200000,Fann,Dakar,5,Ref. 137230,2021.0,HONDA,CB
+Motos,Occasion,4500000,Fann,Dakar,6,Ref. 137231,2022.0,BMW,GS
+Motos,Occasion,1000000,Sicap Dieuppeul,Dakar,4,Ref. 137232,2017.0,PIAGGIO,GT
+Motos,Occasion,550000,Guédiawaye,Dakar,4,Ref. 137233,2016.0,PIAGGIO,Beverly
+Motos,Occasion,340000,Plateau,Dakar,4,Ref. 137236,2019.0,PIAGGIO,Zip
+Motos,Occasion,500000,Parcelles Assainies,Dakar,6,Ref. 137234,2020.0,PIAGGIO,Liberty
+Motos,Neuf,2200000,Almadies,Dakar,3,Ref. 137195,2022.0,YAMAHA,MT
+Motos,Occasion,1650000,Liberté 6,Dakar,7,Ref. 137196,2019.0,BEVERLY,350i
+Motos,Occasion,750000,Rufisque,Dakar,4,Ref. 137197,2019.0,HONDA,SH
+Motos,Occasion,2500000,Parcelles Assainies,Dakar,5,Ref. 137198,2021.0,HONDA,SH
+Motos,Neuf,2500000,Parcelles Assainies,Dakar,5,Ref. 137199,2022.0,YAMAHA,X-Max
+Motos,Neuf,3850000,Parcelles Assainies,Dakar,5,Ref. 137200,2021.0,HONDA,SH
+Motos,Occasion,1600000,Liberté 6 Extension,Dakar,2,Ref. 137201,2021.0,YAMAHA,YBR
+Motos,Neuf,8500000,Sicap Dieuppeul,Dakar,4,Ref. 137202,2022.0,BMW,R
+Scooters,Occasion,450000,Malika,Dakar,1,Ref. 136994,2008.0,HONDA,SH
+Scooters,Occasion,1730000,Fann,Dakar,3,Ref. 137176,2021.0,YAMAHA,MT-09-TRACER
+Motos,Occasion,2680000,Fann,Dakar,6,Ref. 137177,2020.0,YAMAHA,MT
+Scooters,Occasion,2850000,Fann,Dakar,5,Ref. 137178,2022.0,KTM,Duke
+Motos,Occasion,2290000,Ouakam,Dakar,5,Ref. 137189,2018.0,KAWASAKI,Brute Force
+Motos,Occasion,350000,Grand-Dakar,Dakar,2,Ref. 137190,2000.0,SUZUKI,RG
+Motos,Occasion,220000,Sicap Dieuppeul,Dakar,2,Ref. 137166,2017.0,PIAGGIO,Liberty
+Motos,Neuf,675000,Hlm,Dakar,1,Ref. 137156,2022.0,BAJAJ,CT125
+Motos,Neuf,350000,Guédiawaye,Dakar,1,Ref. 137157,2017.0,KYMCO,bw
+Motos,Occasion,250000,Fann,Dakar,5,Ref. 137158,2019.0,HAOUJU,Haouju
+Motos,Occasion,5750000,Plateau,Dakar,2,Ref. 137160,2018.0,BMW,G
+Motos,Occasion,5500000,Parcelles Assainies,Dakar,4,Ref. 137161,2017.0,YAMAHA,CX300
+Motos,Occasion,250000,Ouakam,Dakar,4,Ref. 137162,2016.0,PIAGGIO,Bravo
+Motos,Occasion,70000,Bargny,Dakar,5,Ref. 137126,2015.0,PIAGGIO,X9
+Motos,Occasion,2500000,Plateau,Dakar,5,Ref. 137125,2019.0,SUZUKI,TL
+Motos,Occasion,180000,Malika,Dakar,2,Ref. 137127,2021.0,CAGIVA,cayon
+Motos,Occasion,450000,Hann Maristes,Dakar,4,Ref. 137097,2012.0,YAMAHA,NMAX
+Motos,Occasion,700000,Nord Foire,Dakar,2,Ref. 137098,2015.0,YAMAHA,X-Max
+Motos,Occasion,6000000,Plateau,Dakar,1,Ref. 137096,2020.0,BMW,GS
+Motos,Occasion,1300000,Almadies,Dakar,2,Ref. 137093,2019.0,HONDA,FJS Silver Wing
+Motos,Occasion,380000,Yoff,Dakar,4,Ref. 137094,2012.0,HONDA,PS
+Motos,Occasion,625000,Cambérène,Dakar,5,Ref. 137091,2019.0,HONDA,CB
+Scooters,Occasion,290000,Mermoz Sacré-Coeur,Dakar,5,Ref. 137090,2009.0,YAMAHA,GT
+Scooters,Occasion,500000,Malika,Dakar,1,Ref. 136993,2008.0,HONDA,SH
+Motos,Occasion,250000,Mamelles,Dakar,3,Ref. 136928,2018.0,HONDA,CB
+Motos,Occasion,2500000,Almadies,Dakar,6,Ref. 136922,2018.0,YAMAHA,Tracer
+Motos,Occasion,2200000,Parcelles Assainies,Dakar,5,Ref. 136923,2021.0,HONDA,AFS Wave
+Motos,Occasion,3000000,Parcelles Assainies,Dakar,4,Ref. 136924,2020.0,YAMAHA,yamaha-fazer-600
+Motos,Occasion,3500000,Mbour,Thiès,5,Ref. 136925,2021.0,BMW,GS
+Motos,Occasion,320000,Nord Foire,Dakar,4,Ref. 136926,2020.0,HONDA,SH
+Motos,Occasion,3400000,Cité Avion,Dakar,3,Ref. 136927,2017.0,BMW,C
+Scooters,Occasion,550000,Gibraltar,Dakar,3,Ref. 136847,2009.0,PIAGGIO,Gilera
+Motos,Occasion,950000,Plateau,Dakar,3,Ref. 136827,2017.0,YAMAHA,NMAX
+Motos,Occasion,2700000,Hann Maristes,Dakar,3,Ref. 136828,2019.0,BMW,F
+Motos,Occasion,3380000,Mbour,Thiès,3,Ref. 136719,2008.0,YAMAHA,GRIZZLY-550
+Scooters,Neuf,375000,Pikine Nord,Dakar,5,Ref. 136687,2007.0,KYMCO,Dink
+Scooters,Neuf,475000,Pikine Nord,Dakar,5,Ref. 136688,2022.0,KYMCO,Dink
+Motos,Occasion,1400000,Grand-Yoff,Dakar,6,Ref. 136618,1995.0,HONDA,XL Transalp
+Motos,Occasion,2500000,Tivaouane Peulh,Dakar,2,Ref. 136571,2020.0,YAMAHA,Tracer
+Motos,Occasion,1500000,Vdn,Dakar,3,Ref. 136466,2017.0,HONDA,CBR
+Scooters,Occasion,250000,Hann Bel-Air,Dakar,2,Ref. 136390,2019.0,PIAGGIO,NRG
+Scooters,Occasion,450000,Dieuppeul Derklé,Dakar,2,Ref. 136366,2000.0,HONDA,SH
+Scooters,Occasion,300000,Médina,Dakar,2,Ref. 136356,2006.0,HONDA,FES Pantheon
+Motos,Occasion,400000,Dieuppeul Derklé,Dakar,4,Ref. 136299,2022.0,KTM,jakarta
+Scooters,Occasion,600000,Hlm,Dakar,4,Ref. 136298,2021.0,YAMAHA,T-Max
+Scooters,Occasion,600000,Hlm,Dakar,4,Ref. 136297,2022.0,HONDA,X-ADV
+Scooters,Occasion,3500000,Plateau,Dakar,1,Ref. 136296,2020.0,HONDA,X-ADV
+Scooters,Occasion,600000,Plateau,Dakar,5,Ref. 136289,2010.0,HONDA,SH
+Motos,Occasion,2750000,Hann Maristes,Dakar,6,Ref. 136291,2016.0,YAMAHA,Iron
+Scooters,Occasion,1400000,Liberté 6,Dakar,5,Ref. 136243,2020.0,PIAGGIO,Beverly
+Motos,Occasion,750000,Nord Foire,Dakar,5,Ref. 136196,2006.0,YAMAHA,Majesty
+Scooters,Occasion,1600000,Liberté 6,Dakar,4,Ref. 136156,2020.0,YAMAHA,X-Max
+Scooters,Occasion,550000,Mbao,Dakar,5,Ref. 136117,2020.0,PIAGGIO,Vespa
+Scooters,Occasion,1700000,Pikine Ouest,Dakar,6,Ref. 136118,2020.0,HONDA,NSS Forza
+Scooters,Occasion,700000,Thiès,Thiès,4,Ref. 136091,2012.0,YAMAHA,X-Max
+Motos,Occasion,1850000,Yoff,Dakar,2,Ref. 136089,2006.0,BMW,R1150
+Scooters,Occasion,1100000,Liberté 6,Dakar,7,Ref. 136045,2019.0,YAMAHA,X-Max
+Motos,Occasion,1850000,Almadies,Dakar,3,Ref. 136043,2019.0,KAWASAKI,KLR-650
+Scooters,Occasion,350000,Mbour,Thiès,7,Ref. 136009,2008.0,PIAGGIO,Carnaby
+Scooters,Occasion,1200000,Dieuppeul Derklé,Dakar,4,Ref. 136011,2015.0,PIAGGIO,Beverly
+Scooters,Occasion,790000,Hann Maristes,Dakar,5,Ref. 135563,2019.0,PIAGGIO,Gilera
+Scooters,Occasion,800000,Patte D'Oie,Dakar,1,Ref. 135955,2009.0,VESPA,LML
+Motos,Occasion,550000,Ouakam,Dakar,3,Ref. 135868,2008.0,KTM,RC
+Motos,Occasion,3800000,Yoff,Dakar,7,Ref. 135934,2019.0,HONDA,X-ADV
+Motos,Occasion,5500000,Plateau,Dakar,4,Ref. 135927,2020.0,HONDA,XRV Africa Twin
+Motos,Occasion,520000,Médina,Dakar,6,Ref. 135882,2010.0,YAMAHA,X-Max
+Scooters,Occasion,350000,Plateau,Dakar,6,Ref. 135853,2008.0,PIAGGIO,Free
+Motos,Occasion,3250000,Sicap Foire,Dakar,2,Ref. 135830,2018.0,HONDA,XRV Africa Twin
+Scooters,Occasion,325000,Pikine Nord,Dakar,8,Ref. 135831,2017.0,VESPA,LX
+Motos,Occasion,2700000,Hann Bel-Air,Dakar,6,Ref. 135177,2014.0,BMW,GS
+Motos,Occasion,1400000,Ouakam,Dakar,4,Ref. 135807,2016.0,YAMAHA,XT 600
+Motos,Occasion,3800000,Yoff,Dakar,3,Ref. 135755,2019.0,HONDA,X-ADV
+Scooters,Occasion,650000,Fatick,Fatick,3,Ref. 135748,2014.0,YAMAHA,X-Max
+Scooters,Occasion,850000,Mermoz Sacré-Coeur,Dakar,4,Ref. 135736,2016.0,HONDA,SH
+Motos,Occasion,700000,Plateau,Dakar,4,Ref. 135729,2011.0,YAMAHA,FZ
+Scooters,Occasion,350000,Mamelles,Dakar,3,Ref. 135681,2012.0,HONDA,SH
+Motos,Occasion,190000,Liberté 6,Dakar,2,Ref. 135649,2016.0,PIAGGIO,Liberty
+Motos,Occasion,380000,Point-E,Dakar,2,Ref. 135637,2018.0,MALAGUTY,XSM
+Scooters,Occasion,450000,Pikine Ouest,Dakar,2,Ref. 135633,2008.0,KYMCO,kymco-like
+Scooters,Occasion,450000,Malika,Dakar,3,Ref. 135632,2012.0,PIAGGIO,Liberty
+Motos,Occasion,1600000,Dieuppeul Derklé,Dakar,3,Ref. 135630,2006.0,HONDA,CBR
+Motos,Occasion,500000,Saly Portudal,Thiès,3,Ref. 135626,2018.0,DIRT,bike 145cc
+Motos,Occasion,5000000,Almadies,Dakar,4,Ref. 135622,2021.0,YAMAHA,Niken
+Scooters,Occasion,800000,Mbao,Dakar,2,Ref. 135616,2012.0,YAMAHA,X-City
+Scooters,Occasion,680000,Diamaguene Sicap Mbao,Dakar,2,Ref. 135589,2008.0,HONDA,SH
+Motos,Occasion,3500000,Rufisque,Dakar,3,Ref. 135586,2010.0,CF,Moto TERRALANDER 625
+Motos,Occasion,380000,Sicap Liberté,Dakar,2,Ref. 135574,2010.0,HONDA,AFS Wave
+Motos,Occasion,700000,Mermoz Sacré-Coeur,Dakar,3,Ref. 135564,2010.0,SUZUKI,Address
+Motos,Occasion,2400000,Hann Maristes,Dakar,7,Ref. 135315,2013.0,BMW,GS
+Scooters,Occasion,200000,Gueule-Tapée Fass Colobane,Dakar,2,Ref. 135525,2018.0,PIAGGIO,Zip
+Motos,Occasion,1200000,Dalifort,Dakar,1,Ref. 135508,2014.0,HONDA,CB Hornet
+Motos,Occasion,900000,Hlm,Dakar,4,Ref. 135498,2018.0,DUCATI,Scrambler
+Motos,Occasion,2000000,Mamelles,Dakar,2,Ref. 135494,2018.0,HONDA,CBR
+Motos,Neuf,390000,Pikine Nord,Dakar,7,Ref. 135467,2020.0,KTM,jakarta
+Motos,Occasion,450000,Gueule-Tapée Fass Colobane,Dakar,5,Ref. 135448,2006.0,KYMCO,Grand Dink
+Scooters,Occasion,480000,Gueule-Tapée Fass Colobane,Dakar,5,Ref. 135447,2021.0,KEEWAY,cityblade
+Scooters,Occasion,2000000,Plateau,Dakar,4,Ref. 135429,2020.0,YAMAHA,X-Max
+Motos,Occasion,400000,Grand-Yoff,Dakar,2,Ref. 135405,2013.0,SYM,125S
+Scooters,Occasion,500000,Keur Massar,Dakar,7,Ref. 135390,2007.0,SUZUKI,Burgman
+Motos,Occasion,4000000,Sicap Sacré Coeur,Dakar,1,Ref. 135341,2015.0,HARLEY,Davidson XG750
+Scooters,Occasion,1800000,Hann Maristes,Dakar,2,Ref. 135313,2019.0,SUZUKI,Burgman
+Motos,Occasion,3200000,Hann Maristes,Dakar,6,Ref. 135314,2015.0,BMW,GS
+Motos,Occasion,3500000,Sicap Foire,Dakar,2,Ref. 134881,2019.0,BMW,GS
+Motos,Neuf,900000,Hlm,Dakar,1,Ref. 135274,2008.0,PIAGGIO,Fly
+Motos,Neuf,900000,Hlm,Dakar,1,Ref. 135273,2008.0,YAMAHA,TMax
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135272,2021.0,HONDA,NSS Forza
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135270,2017.0,HONDA,X-ADV
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135269,2021.0,YAMAHA,MT
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135268,2021.0,BMW,R
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135267,2020.0,HONDA,X-ADV
+Motos,Neuf,900000,Hlm,Dakar,2,Ref. 135266,2021.0,HONDA,XRV Africa Twin
+Motos,Neuf,900000,Hlm,Dakar,1,Ref. 135265,2020.0,BMW,GS
+Motos,Neuf,900000,Hlm,Dakar,1,Ref. 135264,2021.0,BMW,GS
+Motos,Neuf,900000,Hlm,Dakar,1,Ref. 135263,2021.0,HONDA,XRV Africa Twin
+Motos,Occasion,430000,Gibraltar,Dakar,2,Ref. 135256,2012.0,YAMAHA,Majesty
+Motos,Occasion,650000,Almadies,Dakar,2,Ref. 135245,2014.0,PIAGGIO,X9
+Motos,Occasion,275000,Yoff,Dakar,4,Ref. 135205,2012.0,SUZUKI,Address
+Scooters,Occasion,750000,Liberté 6,Dakar,4,Ref. 135203,2016.0,HONDA,CTX
+Motos,Occasion,190000,Hlm,Dakar,3,Ref. 135201,2011.0,PIAGGIO,Liberty
+Motos,Occasion,300000,Ngor,Dakar,2,Ref. 135192,2016.0,PEUGEOT,Speedfight
+Motos,Occasion,4000000,Dieuppeul Derklé,Dakar,2,Ref. 135188,2019.0,HONDA,XRV Africa Twin
+Motos,Occasion,2700000,Hann Bel-Air,Dakar,3,Ref. 135176,2014.0,BMW,GS
+Motos,Occasion,4000000,Parcelles Assainies,Dakar,3,Ref. 135169,2018.0,BMW,GS
+Motos,Occasion,1500000,Vdn,Dakar,3,Ref. 135136,2019.0,SUZUKI,Burgman
+Motos,Occasion,550000,Grand-Yoff,Dakar,1,Ref. 135135,2016.0,PIAGGIO,Beverly
+Scooters,Occasion,600000,Point-E,Dakar,3,Ref. 135134,2014.0,VESPA,S
+Motos,Occasion,1000000,Almadies,Dakar,4,Ref. 135127,2005.0,PIAGGIO,Fly
+Scooters,Occasion,500000,Diamaguene Sicap Mbao,Dakar,5,Ref. 135118,2015.0,VESPA,ET4
+Scooters,Occasion,380000,Médina,Dakar,3,Ref. 135097,2018.0,PIAGGIO,Fly
+Motos,Occasion,900000,Guédiawaye,Dakar,4,Ref. 135096,2016.0,HONDA,CRF
+Motos,Occasion,6000000,Dieuppeul Derklé,Dakar,3,Ref. 135089,2020.0,BMW,GS
+Motos,Occasion,8000000,Dieuppeul Derklé,Dakar,3,Ref. 135088,2021.0,BMW,GS
+Motos,Occasion,750000,Mboro,Thiès,3,Ref. 135087,2020.0,SUZUKI,SV
+Scooters,Occasion,7000000,Hlm,Dakar,1,Ref. 135084,2012.0,HONDA,PCX
+Motos,Occasion,650000,Parcelles Assainies,Dakar,3,Ref. 135061,2007.0,PIAGGIO,MP3
+Scooters,Occasion,1100000,Almadies,Dakar,2,Ref. 135014,2021.0,PIAGGIO,Beverly
+Motos,Occasion,350000,Amitié,Dakar,2,Ref. 134984,2016.0,PIAGGIO,Beverly
+Motos,Occasion,400000,Médina,Dakar,1,Ref. 134939,2021.0,MBK,Stunt
+Motos,Occasion,700000,Fann,Dakar,1,Ref. 134928,2015.0,HONDA,SH
+Motos,Occasion,90000,Mermoz Sacré-Coeur,Dakar,1,Ref. 134915,2016.0,BMW,C
+Motos,Occasion,900000,Gueule-Tapée Fass Colobane,Dakar,3,Ref. 134911,2015.0,HONDA,SH
+Motos,Occasion,520000,Gueule-Tapée Fass Colobane,Dakar,2,Ref. 134906,2013.0,YAMAHA,X-Enter
+Motos,Occasion,450000,Nord Foire,Dakar,2,Ref. 134904,2018.0,KAWASAKI,Z750
+Motos,Occasion,480000,Pikine Nord,Dakar,3,Ref. 134900,2012.0,YAMAHA,Majesty
+Motos,Occasion,450000,Pikine Nord,Dakar,4,Ref. 134899,2021.0,KYMCO,Agility
+Scooters,Occasion,400000,Sicap Sacré Coeur,Dakar,1,Ref. 134895,2009.0,HONDA,FJS Silver Wing
+Motos,Occasion,3500000,Sicap Foire,Dakar,1,Ref. 134880,2021.0,HONDA,CB
+Motos,Occasion,2300000,Mamelles,Dakar,1,Ref. 134868,2015.0,BMW,GS
+Motos,Occasion,900000,Hann Bel-Air,Dakar,1,Ref. 134867,2019.0,YAMAHA,Aerox
+Motos,Occasion,160000,Guédiawaye,Dakar,6,Ref. 134865,2016.0,PEUGEOT,103
+Motos,Occasion,1500000,Hann Bel-Air,Dakar,3,Ref. 134857,2007.0,KTM,690
+Motos,Occasion,1550000,Grand-Yoff,Dakar,1,Ref. 134815,2022.0,PEUGEOT,103
+Motos,Occasion,2500000,Médina,Dakar,3,Ref. 134812,2018.0,YAMAHA,MT
+Scooters,Occasion,600000,Yoff,Dakar,2,Ref. 134794,2016.0,HONDA,SH
+Motos,Occasion,2500000,Hlm,Dakar,4,Ref. 134758,2020.0,YAMAHA,MT
+Scooters,Occasion,380000,Pout,Thiès,5,Ref. 134736,2002.0,SUZUKI,Burgman
+Scooters,Occasion,265000,Guédiawaye,Dakar,6,Ref. 134734,2010.0,APRILIA,SR
+Motos,Occasion,3300000,Ngor,Dakar,2,Ref. 134733,2018.0,BMW,GS
+Scooters,Occasion,600000,Ouakam,Dakar,7,Ref. 134728,2022.0,PIAGGIO,Bravo
+Scooters,Occasion,475000,Pikine Nord,Dakar,6,Ref. 134726,2015.0,KYMCO,Like
+Motos,Occasion,450000,Pikine Nord,Dakar,4,Ref. 134725,2021.0,KYMCO,Agility-125
+Motos,Occasion,475000,Pikine Nord,Dakar,4,Ref. 134724,2016.0,KYMCO,People
+Scooters,Occasion,480000,Pikine Nord,Dakar,4,Ref. 134720,2016.0,YAMAHA,Majesty
+Motos,Neuf,3000000,Mbao,Dakar,2,Ref. 134679,2020.0,BMW,GS
+Motos,Occasion,3000000,Sicap Sacré Coeur,Dakar,1,Ref. 134669,2004.0,BMW,R
+Scooters,Occasion,375000,Pikine Ouest,Dakar,4,Ref. 134621,2016.0,APRILIA,Runner
+Motos,Occasion,695000,Pikine Ouest,Dakar,3,Ref. 134620,2016.0,PIAGGIO,Beverly
+Motos,Neuf,900000,Point-E,Dakar,2,Ref. 134570,2020.0,BMW,G
+Motos,Neuf,5000000,Point-E,Dakar,2,Ref. 134568,2020.0,BMW,G
+Motos,Neuf,900000,Point-E,Dakar,2,Ref. 134572,2017.0,YAMAHA,TMax
+Motos,Neuf,900000,Point-E,Dakar,2,Ref. 134571,2021.0,HONDA,XRV Africa Twin
+Motos,Neuf,900000,Point-E,Dakar,2,Ref. 134569,2019.0,KAWASAKI,Versys
+Motos,Occasion,280000,Grand-Dakar,Dakar,1,Ref. 134526,2017.0,APRILIA,SR
+Motos,Occasion,1100000,Grand-Dakar,Dakar,1,Ref. 134446,2001.0,YAMAHA,850
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 134443,2019.0,BMW,K75
+Motos,Occasion,270000,Grand-Dakar,Dakar,1,Ref. 134398,2018.0,PIAGGIO,NRG-DD
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 134345,,HONDA,sh-150
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 134312,,HONDA,sh-150
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 134236,2008.0,HONDA,HONDA-JAZZ
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 134235,,HONDA,FMX-650
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 134232,,KYMCO,kymco-like
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 134119,2004.0,PIAGGIO,X9
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 134123,,HONDA,sh-150
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 134098,2017.0,KAWASAKI,Z1000
+Motos,Occasion,230000,Grand-Dakar,Dakar,1,Ref. 134072,2017.0,GILERA,Stalker-kat
+Motos,Occasion,275000,Grand-Dakar,Dakar,1,Ref. 134088,2004.0,APRILIA,Sportcity
+Motos,Occasion,280000,Grand-Dakar,Dakar,1,Ref. 134089,,APRILIA,Sportcity
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 134097,2005.0,HONDA,HS
+Motos,Occasion,1450000,Grand-Dakar,Dakar,1,Ref. 134102,2007.0,KTM,690
+Motos,Occasion,1450000,Grand-Dakar,Dakar,1,Ref. 134104,2007.0,KTM,690
+Motos,Occasion,1450000,Grand-Dakar,Dakar,1,Ref. 134103,2007.0,KTM,690
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 134043,2001.0,YAMAHA,TDM
+Motos,Occasion,220000,Grand-Dakar,Dakar,1,Ref. 134007,,APRILIA,Leonardo
+Motos,Occasion,140000,Grand-Dakar,Dakar,1,Ref. 134017,2010.0,YAMAHA,1000cm3
+Motos,Occasion,1250000,Grand-Dakar,Dakar,1,Ref. 133909,,PIAGGIO,MP3
+Motos,Occasion,1350000,Grand-Dakar,Dakar,1,Ref. 133907,2011.0,DUCATI,Hypermotard-796
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 133906,2006.0,KTM,450-exc
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 133905,2010.0,YAMAHA,X-city-250
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 133904,2006.0,KTM,450-exc
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 133891,,PIAGGIO,NRG
+Motos,Occasion,3000000,Grand-Dakar,Dakar,1,Ref. 133888,2013.0,KAWASAKI,Z800
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 133766,1990.0,YAMAHA,FZ-750-GENESIS
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 133744,2007.0,PIAGGIO,Lyberty-125-cc
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 133701,2008.0,SUZUKI,GSF-650-Bandit
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 133674,2015.0,HONDA,750-INTEGRA-HONDA-2015
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 133564,2014.0,DAELIM,125cc
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 133561,1990.0,YAMAHA,FZ750-GENESIS
+Motos,Occasion,975000,Grand-Dakar,Dakar,1,Ref. 133369,2018.0,SUZUKI,Bourgoumane
+Motos,Occasion,175000,Grand-Dakar,Dakar,1,Ref. 133364,2016.0,PIAGGIO,NRG
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 133363,2015.0,YAMAHA,Majesty-400
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 133345,2017.0,YAMAHA,MT-09-TRACER
+Motos,Occasion,270000,Grand-Dakar,Dakar,1,Ref. 133304,2017.0,PIAGGIO,Liberty
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 133303,2010.0,PIAGGIO,Liberty
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 133328,,HONDA,JAZZ
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 133329,,HONDA,JAZZ
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 133071,2010.0,YAMAHA,Bruin-250
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 132944,,PIAGGIO,PIAGGIO
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 132956,,PEUGEOT,2007
+Motos,Occasion,700000,Grand-Dakar,Dakar,1,Ref. 132841,2010.0,HONDA,SHI
+Motos,Occasion,1508700,Grand-Dakar,Dakar,1,Ref. 132737,2001.0,BMW,Gs650
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 132662,2009.0,BMW,YDSDJ5
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 132586,,SUZUKI,Bourgoumane
+Motos,Occasion,430000,Grand-Dakar,Dakar,1,Ref. 132587,,YAMAHA,majesty-250cm3
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 132310,,PIAGGIO,X9
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 132309,,PIAGGIO,X9
+Motos,Occasion,380000,Grand-Dakar,Dakar,1,Ref. 132260,,YAMAHA,Majesti
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 132283,,KAWASAKI,Z 750
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 132284,,HONDA,Africa Twin
+Motos,Occasion,160000,Grand-Dakar,Dakar,1,Ref. 132128,,PIAGGIO,Typoon
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 132114,,YAMAHA,majesty-250cm3
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 132052,,YAMAHA,Ybr-125
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 132048,2011.0,SUZUKI,gsxr
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 132047,2011.0,DUCATI,848-Evo
+Motos,Occasion,1900000,Grand-Dakar,Dakar,1,Ref. 131982,2017.0,KAWASAKI,ER6-N
+Motos,Occasion,380000,Grand-Dakar,Dakar,1,Ref. 131981,2010.0,PIAGGIO,Liberty
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 131980,2010.0,YAMAHA,T-Max
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 131979,2016.0,HONDA,INTEGRA-700
+Motos,Occasion,2300000,Grand-Dakar,Dakar,1,Ref. 131978,2014.0,YAMAHA,T-Max
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 131977,2015.0,HONDA,INTEGRA-700
+Motos,Occasion,240000,Grand-Dakar,Dakar,1,Ref. 131744,,GILERA,Runner
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 131543,2007.0,KTM,640
+Motos,Occasion,1900000,Grand-Dakar,Dakar,1,Ref. 131574,2013.0,KTM,690-SMCR
+Motos,Occasion,3800000,Grand-Dakar,Dakar,1,Ref. 131483,2014.0,YAMAHA,RAPTOR-700
+Motos,Occasion,700000,Grand-Dakar,Dakar,1,Ref. 131377,,GILERA,Runner
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 131382,2014.0,KAWASAKI,Z750r
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 131381,,PIAGGIO,Beverly
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 131374,2005.0,HONDA,600-hornet
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 131375,2011.0,KAWASAKI,Z750
+Motos,Occasion,250000,Grand-Dakar,Dakar,1,Ref. 131379,,YAMAHA,Aerox-Nitro
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 131380,2014.0,KAWASAKI,Z750r
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 131384,,YAMAHA,majesty-250cm3
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131383,2012.0,KAWASAKI,Z750
+Motos,Occasion,250000,Grand-Dakar,Dakar,1,Ref. 131332,,YAMAHA,Majesti
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 131205,2010.0,SUZUKI,Hayabusa
+Motos,Occasion,390000,Grand-Dakar,Dakar,1,Ref. 131148,2010.0,PIAGGIO,Liberty
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131146,2017.0,KTM,125-EXC
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131145,2015.0,KTM,125-EXC
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131144,2015.0,KTM,125-EXC
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131143,2015.0,KTM,125-EXC
+Motos,Occasion,2800000,Grand-Dakar,Dakar,1,Ref. 131142,2016.0,KAWASAKI,Z800
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 131141,2015.0,KAWASAKI,ER6-N
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 131140,2012.0,KYMCO,Agility-125
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 131149,,PIAGGIO,ET300
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 131150,2012.0,SUZUKI,SV650
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 131152,2012.0,SUZUKI,SV650
+Motos,Occasion,850000,Grand-Dakar,Dakar,1,Ref. 131151,2012.0,SUZUKI,SV650
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 131082,,PIAGGIO,150-SUPER
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 130997,,HONDA,SH
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 130998,,YAMAHA,X-Max
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 130871,2016.0,HONDA,SHI
+Motos,Occasion,850000,Grand-Dakar,Dakar,1,Ref. 130799,,HONDA,FORZA
+Motos,Occasion,295000,Grand-Dakar,Dakar,1,Ref. 130798,,PIAGGIO,X8
+Motos,Occasion,495000,Grand-Dakar,Dakar,1,Ref. 130797,,HONDA,FORZA
+Motos,Occasion,595000,Grand-Dakar,Dakar,1,Ref. 130796,,HONDA,FORZA
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 130749,,YAMAHA,Bazooka-400
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 130305,,PIAGGIO,Beverly
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 130306,,BMW,BMW-F650
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 130096,,KYMCO,Xciting-250
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 130137,2015.0,KYMCO,Downtown
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 129968,2010.0,BMW,BMW-F650
+Motos,Occasion,4000000,Grand-Dakar,Dakar,1,Ref. 129959,2013.0,YAMAHA,Raptor-750
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 129813,,PIAGGIO,X9
+Motos,Occasion,1100000,Grand-Dakar,Dakar,1,Ref. 129823,2007.0,DUCATI,Multistrada-1000-DS
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 129819,2015.0,BMW,BMW
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 129798,2014.0,PIAGGIO,MP3
+Motos,Occasion,150000,Grand-Dakar,Dakar,1,Ref. 129751,,MBK,Rocket
+Motos,Occasion,165000,Grand-Dakar,Dakar,1,Ref. 129755,,PIAGGIO,Typoon
+Motos,Occasion,110000,Grand-Dakar,Dakar,1,Ref. 129764,,PEUGEOT,Vivacity
+Motos,Occasion,165000,Grand-Dakar,Dakar,1,Ref. 129763,,PIAGGIO,Liberty
+Motos,Occasion,115000,Grand-Dakar,Dakar,1,Ref. 129762,,YAMAHA,MBK-OVETO
+Motos,Occasion,135000,Grand-Dakar,Dakar,1,Ref. 129761,,PIAGGIO,Vespa
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 129760,,YAMAHA,Majesti
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 129759,,PIAGGIO,Liberty
+Motos,Occasion,265000,Grand-Dakar,Dakar,1,Ref. 129758,,PIAGGIO,Liberty
+Motos,Occasion,140000,Grand-Dakar,Dakar,1,Ref. 129757,,MBK,Booster
+Motos,Occasion,125000,Grand-Dakar,Dakar,1,Ref. 129756,,KYMCO,Agility-125
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 129754,,YAMAHA,Majesti
+Motos,Occasion,160000,Grand-Dakar,Dakar,1,Ref. 129753,,PIAGGIO,Liberty
+Motos,Occasion,390000,Grand-Dakar,Dakar,1,Ref. 129752,2016.0,PIAGGIO,X9
+Motos,Occasion,100000,Grand-Dakar,Dakar,1,Ref. 129750,,PIAGGIO,Zip
+Motos,Occasion,135000,Grand-Dakar,Dakar,1,Ref. 129749,,PIAGGIO,Zip
+Motos,Occasion,135000,Grand-Dakar,Dakar,1,Ref. 129748,,PEUGEOT,FC
+Motos,Occasion,170000,Grand-Dakar,Dakar,1,Ref. 129747,2015.0,PEUGEOT,furious-competition
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 129780,2012.0,PIAGGIO,MP3
+Motos,Occasion,135000,Grand-Dakar,Dakar,1,Ref. 129740,,PIAGGIO,NRG
+Motos,Occasion,250000,Grand-Dakar,Dakar,1,Ref. 129739,,YAMAHA,Majesti
+Motos,Occasion,175000,Grand-Dakar,Dakar,1,Ref. 129741,2017.0,SUZUKI,A45A
+Motos,Occasion,290000,Grand-Dakar,Dakar,1,Ref. 129742,,PIAGGIO,X9
+Motos,Occasion,150000,Grand-Dakar,Dakar,1,Ref. 129744,,PEUGEOT,FC
+Motos,Occasion,165000,Grand-Dakar,Dakar,1,Ref. 129743,,APRILIA,Customized
+Motos,Occasion,125000,Grand-Dakar,Dakar,1,Ref. 129745,,APRILIA,650cc
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 125765,2015.0,SUZUKI,AX100
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 125722,,YAMAHA,R1
+Motos,Occasion,1550000,Grand-Dakar,Dakar,1,Ref. 125707,2006.0,TRIUMPH,Daytona-675
+Motos,Occasion,1300000,Grand-Dakar,Dakar,1,Ref. 125752,1996.0,HONDA,Transalp
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 125719,2013.0,KAWASAKI,Z1000
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 125723,,YAMAHA,R1
+Motos,Occasion,2100000,Grand-Dakar,Dakar,1,Ref. 125708,2013.0,BMW,F700GS
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 125697,2012.0,TRIUMPH,Daytona-675
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 125604,,YAMAHA,Panthéon
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 125576,,YAMAHA,X-Max
+Motos,Occasion,240000,Grand-Dakar,Dakar,1,Ref. 125555,2004.0,PIAGGIO,Liberty
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 125523,2007.0,HONDA,SH-125-ou-150
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 125522,,YAMAHA,Majesty-400
+Motos,Occasion,110000,Grand-Dakar,Dakar,1,Ref. 125521,2007.0,PIAGGIO,Liberty
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 125520,,APRILIA,Leonardo
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 125484,2012.0,YAMAHA,fz16
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 125386,2002.0,PIAGGIO,Beverly
+Motos,Occasion,475000,Grand-Dakar,Dakar,1,Ref. 125401,2003.0,PIAGGIO,X9
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 125394,2010.0,YAMAHA,T-Max
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 125366,2015.0,TRIUMPH,Stree Triple
+Motos,Occasion,1650000,Grand-Dakar,Dakar,1,Ref. 125264,2005.0,DUCATI,620-multistrada
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 125221,2007.0,KTM,450
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 125218,,PIAGGIO,Liberty
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 125217,2013.0,YAMAHA,T-Max
+Motos,Occasion,375000,Grand-Dakar,Dakar,1,Ref. 124929,2012.0,HONDA,swing-150
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 124912,2012.0,PIAGGIO,150-SUPER
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 124845,2016.0,BETA,400-rr
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 124835,1995.0,YAMAHA,XTZ-750
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 124844,2016.0,BETA,400-rr
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 124029,2002.0,YAMAHA,yamaha-fazer-600
+Motos,Occasion,585000,Grand-Dakar,Dakar,1,Ref. 123852,2011.0,YAMAHA,X-city-250
+Motos,Occasion,3000000,Grand-Dakar,Dakar,1,Ref. 123853,,YAMAHA,350-CM3
+Motos,Occasion,110000,Grand-Dakar,Dakar,1,Ref. 123696,2000.0,PEUGEOT,peu
+Motos,Occasion,280000,Grand-Dakar,Dakar,1,Ref. 123710,2007.0,PIAGGIO,Liberty
+Motos,Occasion,850000,Grand-Dakar,Dakar,1,Ref. 123686,2009.0,YAMAHA,Ybr-125
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 123666,,KTM,jakarta
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 123614,2013.0,HONDA,HONDA-CBR-1OOO
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 123622,1989.0,BMW,K75
+Motos,Occasion,1700000,Grand-Dakar,Dakar,1,Ref. 123578,,TRIUMPH,Stree Triple
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 123609,1999.0,SUZUKI,650-dr
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 123423,2009.0,YAMAHA,YBR
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 123317,,PIAGGIO,Nrj
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 122867,2013.0,PIAGGIO,MP3
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 122868,,YAMAHA,1000cm3
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 122875,,SUZUKI,450-LTR
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 122865,2007.0,PIAGGIO,X9
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 122886,2008.0,YAMAHA,YZF-r6-600
+Motos,Occasion,1970000,Grand-Dakar,Dakar,1,Ref. 122866,2007.0,HONDA,Transalp
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 122058,,TRIUMPH,1050
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 122059,,KYMCO,People-S
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 122029,,YAMAHA,150
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 121289,2015.0,PEUGEOT,peu
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 121277,,YAMAHA,x
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 121276,,HONDA,SH
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 120359,2004.0,BMW,autre
+Motos,Occasion,4000000,Grand-Dakar,Dakar,1,Ref. 120245,,BMW,S1000
+Motos,Occasion,325000,Grand-Dakar,Dakar,1,Ref. 120127,2000.0,PIAGGIO,Liberty
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 119835,2006.0,SUZUKI,gsxr
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 119684,,MBK,skylinner
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 119673,,PIAGGIO,Zip
+Motos,Occasion,1700000,Grand-Dakar,Dakar,1,Ref. 119636,,KTM,Ktm-690
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 119653,2003.0,YAMAHA,polaris
+Motos,Occasion,2300000,Grand-Dakar,Dakar,1,Ref. 119367,2014.0,KAWASAKI,ER6-N
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 119360,2014.0,BMW,C-600-Sport
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 119120,2007.0,KTM,950-ADVENTURE
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 119133,,YAMAHA,majesty-250cm3
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 119088,2010.0,KAWASAKI,Z 750
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 119008,2012.0,KAWASAKI,Ninja
+Motos,Occasion,100000,Grand-Dakar,Dakar,0,Ref. 118263,,HONDA,honda
+Motos,Occasion,1550000,Grand-Dakar,Dakar,1,Ref. 118265,2010.0,KTM,950-ADVENTURE
+Motos,Occasion,6500000,Grand-Dakar,Dakar,1,Ref. 118166,2014.0,YAMAHA,V-Max
+Motos,Occasion,2200000,Grand-Dakar,Dakar,1,Ref. 118138,2011.0,KAWASAKI,KLX-450-R
+Motos,Occasion,240000,Grand-Dakar,Dakar,1,Ref. 118131,,PIAGGIO,1050 Skipper
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 118128,2013.0,PIAGGIO,MP3
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 118127,2013.0,PIAGGIO,MP3
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 118102,,YAMAHA,XT600
+Motos,Occasion,3100000,Grand-Dakar,Dakar,1,Ref. 118100,2010.0,BMW,GS-1200
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 118099,2011.0,TRIUMPH,Tiger-1050
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 118098,2011.0,TRIUMPH,Tiger-1050
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 118079,,APRILIA,Leonardo
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 118078,,HONDA,FORESIGNT
+Motos,Occasion,2800000,Grand-Dakar,Dakar,1,Ref. 118041,2012.0,YAMAHA,1000cm3
+Motos,Occasion,2800000,Grand-Dakar,Dakar,1,Ref. 118040,2012.0,YAMAHA,Quad-grizzly-300
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 117984,,APRILIA,Scarabeo
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 117983,2010.0,APRILIA,Scarabeo-250
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 117824,2014.0,KTM,jakarta
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 117778,,HONDA,sh-150
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 117777,,GILERA,Runner
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 117764,,PIAGGIO,X9
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 117741,2013.0,SUZUKI,ROUTIERE
+Motos,Occasion,150000,Grand-Dakar,Dakar,0,Ref. 117744,2014.0,BMW,BMW-F650
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 117765,2009.0,PIAGGIO,X9
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 117532,2015.0,KAWASAKI,450KXF
+Motos,Occasion,175000,Grand-Dakar,Dakar,1,Ref. 117149,,PIAGGIO,Free
+Motos,Occasion,875000,Grand-Dakar,Dakar,1,Ref. 117151,1996.0,BMW,K75
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 117091,2013.0,YAMAHA,X-city-250
+Motos,Occasion,100000,Grand-Dakar,Dakar,0,Ref. 116840,,MBK,Booster
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 116870,2013.0,GILERA,GP-800
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 116729,2014.0,APRILIA,Scarabeo
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 116730,2014.0,APRILIA,Scarabeo
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 116731,2013.0,APRILIA,Scarabeo
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 116732,2013.0,APRILIA,500
+Motos,Occasion,750000,Grand-Dakar,Dakar,1,Ref. 116733,2013.0,APRILIA,Scarabeo
+Motos,Occasion,750000,Grand-Dakar,Dakar,1,Ref. 116734,2014.0,APRILIA,500
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 116445,2008.0,KTM,690-SMCR
+Motos,Occasion,780000,Grand-Dakar,Dakar,1,Ref. 116466,2013.0,PIAGGIO,X10
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 116467,2014.0,PIAGGIO,X10
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 115830,2004.0,YAMAHA,majesty-250cm3
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 115831,2010.0,SUZUKI,650 competition
+Motos,Occasion,1000000,Grand-Dakar,Dakar,1,Ref. 115352,,PIAGGIO,MP3
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 115233,2006.0,YAMAHA,Raptor
+Motos,Occasion,2350000,Grand-Dakar,Dakar,1,Ref. 112850,2012.0,YAMAHA,r6
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 112743,,APRILIA,Scarabeo
+Motos,Occasion,150000,Grand-Dakar,Dakar,1,Ref. 112538,2005.0,PIAGGIO,ET
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 112547,2006.0,YAMAHA,T-Max
+Motos,Occasion,299900,Grand-Dakar,Dakar,0,Ref. 112566,,PIAGGIO,Liberty
+Motos,Occasion,299900,Grand-Dakar,Dakar,0,Ref. 112567,,PIAGGIO,Liberty
+Motos,Occasion,250000,Grand-Dakar,Dakar,1,Ref. 112568,,PIAGGIO,Liberty
+Motos,Occasion,2300000,Grand-Dakar,Dakar,0,Ref. 112512,2010.0,YAMAHA,RAPTOR-350
+Motos,Occasion,1850000,Grand-Dakar,Dakar,1,Ref. 112525,2013.0,YAMAHA,RAPTOR-700
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 112374,2012.0,HONDA,SH-125-ou-150
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 112376,,PIAGGIO,Liberty
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 112272,,HYOSUNG,hy150
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 112277,2012.0,HONDA,sh-150
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 112298,,KTM,jakarta
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 112314,2008.0,KAWASAKI,Z750
+Motos,Occasion,1600000,Grand-Dakar,Dakar,1,Ref. 112315,2008.0,KAWASAKI,Z 750
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 112316,2008.0,KAWASAKI,Z750
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 112330,2000.0,YAMAHA,XTE-600
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 112062,2013.0,KAWASAKI,Z750
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 112065,,YAMAHA,1000cm3
+Motos,Occasion,3900000,Grand-Dakar,Dakar,0,Ref. 111818,2007.0,SUZUKI,SV-1000-S
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 111867,2010.0,HONDA,honda
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 111774,2006.0,MBK,Majesty
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 111687,,HONDA,z-650
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 111688,1997.0,APRILIA,650cc
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 111689,1997.0,APRILIA,650cc
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 111690,1997.0,APRILIA,650cc
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 111706,2006.0,APRILIA,Scarabeo
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 111656,,PIAGGIO,X9
+Motos,Occasion,750000,Grand-Dakar,Dakar,1,Ref. 111542,,CAGIVA,cayon
+Motos,Occasion,1900000,Grand-Dakar,Dakar,1,Ref. 111544,,YAMAHA,2018 QUAD-250-GRIZZLY
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 111573,,KYMCO,Agility-125
+Motos,Occasion,1400000,Grand-Dakar,Dakar,1,Ref. 111574,,YAMAHA,r6
+Motos,Occasion,380000,Grand-Dakar,Dakar,1,Ref. 111576,,YAMAHA,Leonardo-250cm3
+Motos,Occasion,1450000,Grand-Dakar,Dakar,1,Ref. 111498,2006.0,SUZUKI,DR-400-SM
+Motos,Occasion,2200000,Grand-Dakar,Dakar,1,Ref. 111507,2011.0,YAMAHA,FZ1
+Motos,Occasion,2750000,Grand-Dakar,Dakar,1,Ref. 111508,2009.0,YAMAHA,FZ1
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 111509,2011.0,YAMAHA,FZ1
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 111510,2011.0,YAMAHA,FZ1
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 111532,2007.0,PIAGGIO,X9
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 111536,,HONDA,sh-150
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 111537,,PIAGGIO,Beverly
+Motos,Occasion,1900000,Grand-Dakar,Dakar,1,Ref. 111447,,YAMAHA,2018 QUAD-250-GRIZZLY
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 111352,,APRILIA,Leonardo
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 111283,,YAMAHA,booster--hors-serie
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 111308,,YAMAHA,TTR-600
+Motos,Occasion,700000,Grand-Dakar,Dakar,1,Ref. 110416,,PIAGGIO,X8
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 110212,,PIAGGIO,NRG
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 110213,2007.0,SUZUKI,DR
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 110155,1998.0,YAMAHA,4UN-TRX-850
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 110001,,YAMAHA,majesty-250cm3
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 110002,,PIAGGIO,X9
+Motos,Occasion,6000000,Grand-Dakar,Dakar,0,Ref. 110036,,BMW,S1000
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 109943,,GILERA,Runner
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 109962,2010.0,BMW,BMW-F650
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 109854,,APRILIA,Leonardo
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 109727,2006.0,YAMAHA,RAPTOR-700
+Motos,Occasion,2400000,Grand-Dakar,Dakar,0,Ref. 109737,2011.0,PIAGGIO,MP3
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 109772,,YAMAHA,majesty-250cm3
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 109680,2005.0,APRILIA,ATLANTIK
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 109681,2010.0,YAMAHA,T-Max
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 109682,,YAMAHA,Quad-grizzly-300
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 108144,2007.0,PIAGGIO,X9
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 108154,2006.0,HONDA,Transalp
+Motos,Occasion,1234567,Grand-Dakar,Dakar,0,Ref. 105328,2008.0,HONDA,FORZA-Z
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 105329,2007.0,HONDA,FORZA
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 105334,,KTM,autre
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 105237,1993.0,SUZUKI,DR-650-DJEBEL
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 105172,,KYMCO,DINK-200i
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 105123,2010.0,PEUGEOT,furious-competition
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 104970,2013.0,YAMAHA,GRIZZLY-550
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 104914,,YAMAHA,Maxster
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 104924,1993.0,YAMAHA,XT-(E)-600
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 104428,2011.0,PIAGGIO,x-evo
+Motos,Occasion,2800000,Grand-Dakar,Dakar,1,Ref. 104429,2013.0,YAMAHA,xj6
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 104430,2012.0,TRIUMPH,2012
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 104442,,KTM,jakarta
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 104165,,PIAGGIO,Liberty
+Motos,Occasion,395000,Grand-Dakar,Dakar,0,Ref. 104097,2010.0,YAMAHA,majesty-250cm3
+Motos,Occasion,500000,Grand-Dakar,Dakar,1,Ref. 104117,,APRILIA,Scarabeo
+Motos,Occasion,650000,Grand-Dakar,Dakar,1,Ref. 104118,,APRILIA,Sportcity
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 104119,,APRILIA,Sportcity
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 104120,,PIAGGIO,Beverly
+Motos,Occasion,2300000,Grand-Dakar,Dakar,1,Ref. 103942,2008.0,KTM,990
+Motos,Occasion,5000000,Grand-Dakar,Dakar,1,Ref. 103943,2007.0,APRILIA,Scarabeo-250
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 103945,2011.0,YAMAHA,X-Max
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 101793,1998.0,HONDA,HONDA-JAZZ
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 101794,2004.0,HONDA,125-R
+Motos,Occasion,3600000,Grand-Dakar,Dakar,1,Ref. 101795,2011.0,PIAGGIO,polaris
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 101740,,GILERA,Runner
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 101518,2011.0,PIAGGIO,X9
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 101477,2006.0,KAWASAKI,Z1000
+Motos,Occasion,1250000,Grand-Dakar,Dakar,0,Ref. 101236,2010.0,GILERA,GP-800
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 101254,2006.0,KAWASAKI,250
+Motos,Occasion,1350000,Grand-Dakar,Dakar,0,Ref. 101288,2009.0,BOMBARDIER,650DS
+Motos,Occasion,1350000,Grand-Dakar,Dakar,1,Ref. 101289,2009.0,BOMBARDIER,650DS
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 101205,1990.0,HONDA,Africa Twin
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 101206,1990.0,HONDA,Africa Twin
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 101207,1990.0,HONDA,Africa Twin
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 101223,,MBK,Stunt
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 101224,2010.0,YAMAHA,2018 QUAD-250-GRIZZLY
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 101064,2004.0,HONDA,sh-150
+Motos,Occasion,4000000,Grand-Dakar,Dakar,0,Ref. 101081,2012.0,YAMAHA,Raptor
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 101083,2008.0,YAMAHA,yfz-450
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 100773,,KYMCO,dagangy
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 100774,2011.0,PIAGGIO,2005 Ape
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 100782,,TRIUMPH,Triple
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 100783,,PIAGGIO,250
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 100784,,YAMAHA,Majesti
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 100785,,PIAGGIO,X9
+Motos,Occasion,100000,Grand-Dakar,Dakar,1,Ref. 100786,,PIAGGIO,Typoon
+Motos,Occasion,100000,Grand-Dakar,Dakar,1,Ref. 100787,,PIAGGIO,Typoon
+Motos,Occasion,275000,Grand-Dakar,Dakar,0,Ref. 99887,,SUZUKI,Bourgoumane
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 99888,2009.0,HONDA,VFR 800
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 99748,,MBK,Rocket
+Motos,Occasion,280000,Grand-Dakar,Dakar,0,Ref. 99703,,YAMAHA,MBK-OVETO
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 99712,2010.0,KTM,950-super-moto
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 99723,,MBK,Booster
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 99519,2009.0,HONDA,hornet
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 99246,,YAMAHA,Majesti
+Motos,Occasion,639000,Grand-Dakar,Dakar,0,Ref. 99247,2000.0,YAMAHA,majesty-250cm3
+Motos,Occasion,550000,Grand-Dakar,Dakar,1,Ref. 99248,,YAMAHA,majesty-250cm3
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 99158,,YAMAHA,Faser
+Motos,Occasion,3500000,Grand-Dakar,Dakar,0,Ref. 99159,,DUCATI,848-Evo
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 98313,,GILERA,Runner
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 98314,,HONDA,sh-150
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 98315,,HONDA,sh-150
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 98236,,YAMAHA,Majesti
+Motos,Occasion,380000,Grand-Dakar,Dakar,0,Ref. 98237,,YAMAHA,Majesti
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 98238,2011.0,TRIUMPH,Stree Triple
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 98239,2011.0,TRIUMPH,Stree Triple
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 98240,2011.0,TRIUMPH,Stree Triple
+Motos,Occasion,2200000,Grand-Dakar,Dakar,0,Ref. 98241,2012.0,KAWASAKI,ER6-N
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 98265,,PIAGGIO,ET
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 98113,,KAWASAKI,Ninja
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 98115,2004.0,HONDA,Dominator
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 98116,2004.0,HONDA,Dominator
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 98130,2012.0,HONDA,Sh 300i
+Motos,Occasion,2800000,Grand-Dakar,Dakar,0,Ref. 98139,2009.0,KTM,990
+Motos,Occasion,220000,Grand-Dakar,Dakar,0,Ref. 98048,2011.0,KTM,jakarta
+Motos,Occasion,290000,Grand-Dakar,Dakar,0,Ref. 98049,2012.0,KYMCO,Dink
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 98050,2008.0,PIAGGIO,X9
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 98051,2008.0,PIAGGIO,X9
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 98072,1995.0,BOMBARDIER,650DS
+Motos,Occasion,5000000,Grand-Dakar,Dakar,0,Ref. 98078,,PIAGGIO,BUGGY
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 96817,2012.0,PIAGGIO,MP3
+Motos,Occasion,800000,Grand-Dakar,Dakar,1,Ref. 96818,2012.0,PIAGGIO,MP3
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 96628,,PIAGGIO,Vespa
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96629,,YAMAHA,X-city-250
+Motos,Occasion,1750000,Grand-Dakar,Dakar,0,Ref. 96451,2008.0,TRIUMPH,Stree Triple
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96402,2010.0,TRIUMPH,1050
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96403,2010.0,TRIUMPH,1050
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96404,2010.0,TRIUMPH,1050
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96405,2010.0,TRIUMPH,1050
+Motos,Occasion,100000,Grand-Dakar,Dakar,0,Ref. 96409,2012.0,BMW,K1200RS
+Motos,Occasion,225000,Grand-Dakar,Dakar,0,Ref. 96316,,PIAGGIO,Energy
+Motos,Occasion,3000000,Grand-Dakar,Dakar,1,Ref. 96320,,HONDA,Transalp
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 96321,,YAMAHA,yfz-450
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 96322,,SUZUKI,QUAD-LTZ-400
+Motos,Occasion,2500000,Grand-Dakar,Dakar,1,Ref. 96323,2004.0,YAMAHA,TTR-250
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 96324,2004.0,YAMAHA,TTR-250
+Motos,Occasion,2800000,Grand-Dakar,Dakar,1,Ref. 96325,,SUZUKI,250-OZARK
+Motos,Occasion,3700000,Grand-Dakar,Dakar,1,Ref. 96326,,YAMAHA,QUAD-WOLVERINE
+Motos,Occasion,2700000,Grand-Dakar,Dakar,1,Ref. 96327,2007.0,YAMAHA,QUAD-BIG-BEAR-250
+Motos,Occasion,3400000,Grand-Dakar,Dakar,1,Ref. 96328,2010.0,YAMAHA,QUAD-250-BRUIN
+Motos,Occasion,4300000,Grand-Dakar,Dakar,1,Ref. 96329,,YAMAHA,QUAD-450-RAPTOR
+Motos,Occasion,4500000,Grand-Dakar,Dakar,1,Ref. 96330,,KTM,QUAD-525-SX
+Motos,Occasion,3500000,Grand-Dakar,Dakar,1,Ref. 96331,,HONDA,350-rancher
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 96332,2005.0,BOMBARDIER,QUAD-200-RALLY
+Motos,Occasion,4300000,Grand-Dakar,Dakar,1,Ref. 96333,,KAWASAKI,450KXF
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96334,,HONDA,125-VARADERO
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96335,,YAMAHA,350-grizzly
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96336,2006.0,YAMAHA,350-grizzly
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96337,,YAMAHA,600-BELGARDA
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96338,,SUZUKI,DRZ-400
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96339,,BETA,400-rr
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96340,,YAMAHA,250-ttr
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96341,,YAMAHA,450-YFZ
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 96368,,YAMAHA,majesty-250cm3
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96300,,YAMAHA,X-city-250
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 96301,,YAMAHA,X-city-250
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 96199,2006.0,BMW,K1200GT
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96200,,BMW,R 100 GS
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96201,,BMW,R1150RT
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 96202,,BMW,K75
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 95999,,APRILIA,X9
+Motos,Occasion,4500000,Grand-Dakar,Dakar,0,Ref. 95867,2012.0,HONDA,DN-01
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 95868,2005.0,HONDA,Panthéon
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 95869,2010.0,HONDA,FORESIGNT
+Motos,Occasion,3800000,Grand-Dakar,Dakar,1,Ref. 95870,2012.0,YAMAHA,T-Max
+Motos,Occasion,310000,Grand-Dakar,Dakar,1,Ref. 95871,2012.0,YAMAHA,MBK-80-CC
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 95891,,SUZUKI,450-LTR
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 95895,2009.0,HONDA,Honda-CBR-600
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 95799,2009.0,YAMAHA,X-city-250
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 95813,,APRILIA,mana-850
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 95686,2008.0,DAELIM,125cc
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 95692,,HONDA,FORESIGNT
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 95693,,HONDA,HONDA-JAZZ
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 95239,1997.0,HONDA,Forseight
+Motos,Occasion,1950000,Grand-Dakar,Dakar,0,Ref. 95143,2008.0,SUZUKI,125 EN
+Motos,Occasion,990000,Grand-Dakar,Dakar,0,Ref. 95144,,PIAGGIO,150-SUPER
+Motos,Occasion,1700000,Grand-Dakar,Dakar,0,Ref. 95169,2004.0,YAMAHA,WRF-250
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 95182,2007.0,YAMAHA,T-Max
+Motos,Occasion,599000,Grand-Dakar,Dakar,0,Ref. 95090,,APRILIA,Sportcity
+Motos,Occasion,875000,Grand-Dakar,Dakar,0,Ref. 95091,,APRILIA,Sportcity
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 95092,,APRILIA,Sportcity
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 95093,,APRILIA,Sportcity
+Motos,Occasion,495000,Grand-Dakar,Dakar,0,Ref. 95094,,APRILIA,Sportcity
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 95097,2008.0,PIAGGIO,X9
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 95098,2010.0,PIAGGIO,Liberty
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 95099,2010.0,YAMAHA,XC
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 95100,2010.0,TRIUMPH,Daytona-675
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 95119,,KAWASAKI,V-Max
+Motos,Occasion,260000,Grand-Dakar,Dakar,0,Ref. 95120,,MBK,Booster
+Motos,Occasion,2300000,Grand-Dakar,Dakar,0,Ref. 95016,,TRIUMPH,Stree Triple
+Motos,Occasion,850000,Grand-Dakar,Dakar,0,Ref. 95020,2000.0,HONDA,Dominator
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 95027,,GILERA,2-temps
+Motos,Occasion,5200000,Grand-Dakar,Dakar,0,Ref. 95046,2011.0,KTM,990
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 95059,,APRILIA,Scarabeo-250
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 95060,2004.0,APRILIA,Scarabeo-250
+Motos,Occasion,1650000,Grand-Dakar,Dakar,0,Ref. 94960,2012.0,PIAGGIO,MP3
+Motos,Occasion,1650000,Grand-Dakar,Dakar,0,Ref. 94961,2012.0,PIAGGIO,MP3
+Motos,Occasion,1650000,Grand-Dakar,Dakar,0,Ref. 94962,2012.0,PIAGGIO,MP3
+Motos,Occasion,1350000,Grand-Dakar,Dakar,1,Ref. 94963,2012.0,PIAGGIO,MP3
+Motos,Occasion,1350000,Grand-Dakar,Dakar,0,Ref. 94964,2012.0,PIAGGIO,MP3
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 94965,2012.0,PIAGGIO,MP3
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 94966,2012.0,PIAGGIO,MP3
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 94967,2012.0,PIAGGIO,MP3
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 94968,2012.0,PIAGGIO,MP3
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 94975,2009.0,HONDA,SHI
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 94977,2002.0,PIAGGIO,X9
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 93682,2004.0,PIAGGIO,ET
+Motos,Occasion,2700000,Grand-Dakar,Dakar,0,Ref. 93683,2004.0,BMW,K1200GT
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 93556,2006.0,APRILIA,sr-125
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 93468,1989.0,YAMAHA,tenere-660
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 93469,1989.0,YAMAHA,tenere-660
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 93470,,KAWASAKI,KLR-650
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 93471,,YAMAHA,T-Max
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 93472,,HONDA,Dominator
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 93492,,PIAGGIO,Hexagon
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 93493,2012.0,PIAGGIO,X8
+Motos,Occasion,290000,Grand-Dakar,Dakar,0,Ref. 92773,,PIAGGIO,Liberty
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 92684,2007.0,PIAGGIO,X9
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 92685,2007.0,PIAGGIO,X9
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 92686,2007.0,PIAGGIO,X9
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 92603,2009.0,SUZUKI,Bourgoumane
+Motos,Occasion,3500000,Grand-Dakar,Dakar,0,Ref. 92604,2011.0,KAWASAKI,Z1000
+Motos,Occasion,1400000,Grand-Dakar,Dakar,0,Ref. 92605,2012.0,PIAGGIO,ET300
+Motos,Occasion,160000,Grand-Dakar,Dakar,0,Ref. 92606,2006.0,PIAGGIO,Zip
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 89714,,HONDA,SHI
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 89718,2008.0,HONDA,125-R
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89744,,YAMAHA,Fz6
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89745,,YAMAHA,Fz6
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89746,,YAMAHA,FZ1
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89747,,YAMAHA,FZ1
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89748,,YAMAHA,FZ1
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 89749,,MOTO,Morini Z
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 89750,1997.0,APRILIA,650cc
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 89640,,GILERA,typhon-2-temps
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 89651,,YAMAHA,Majesti
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 89652,,GILERA,Runner
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 89706,,PIAGGIO,X9
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 89596,,KTM,supermotard-950
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 89639,,GILERA,2-temps
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 89517,2003.0,BMW,GS1150
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 88812,,PIAGGIO,X9
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 88813,,PIAGGIO,1050 Skipper
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 88550,2010.0,MBK,Majesty
+Motos,Occasion,195000,Grand-Dakar,Dakar,0,Ref. 88554,,HONDA,FORESIGNT
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 88472,,TRIUMPH,1050
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88508,,MBK,Stunt
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88509,,MBK,Stunt
+Motos,Occasion,2800000,Grand-Dakar,Dakar,0,Ref. 88513,2011.0,YAMAHA,T-Max
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 88408,,HONDA,SHI
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 88409,,PIAGGIO,X9
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 88410,,PIAGGIO,Liberty
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 88430,2010.0,MBK,Stunt
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 88448,,PIAGGIO,Liberty
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88457,,TRIUMPH,Daytona-675
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88458,,YAMAHA,Fz6
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88459,,KTM,950
+Motos,Occasion,100000,Grand-Dakar,Dakar,0,Ref. 88379,2011.0,MBK,Majesty
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 88380,,PIAGGIO,Vespa
+Motos,Occasion,200000,Grand-Dakar,Dakar,1,Ref. 88381,,PIAGGIO,Vespa
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 88275,,PIAGGIO,Liberty
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 88276,,PIAGGIO,Liberty
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 88215,2010.0,KTM,MBK
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 88222,,PIAGGIO,Free
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 88234,,YAMAHA,XC
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 88235,,YAMAHA,XC
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 88236,,YAMAHA,XC
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 88145,2006.0,PIAGGIO,X8
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 88146,2004.0,PIAGGIO,X9
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 88121,2011.0,HONDA,600-hornet
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 88122,2006.0,KAWASAKI,Z1000
+Motos,Occasion,375000,Grand-Dakar,Dakar,0,Ref. 87956,2012.0,KTM,jakarta
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 87984,2010.0,KYMCO,Fily
+Motos,Occasion,220000,Grand-Dakar,Dakar,0,Ref. 87992,2008.0,APRILIA,Scarabeo
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 87850,,PIAGGIO,X8
+Motos,Occasion,380000,Grand-Dakar,Dakar,1,Ref. 87851,,PIAGGIO,X8
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 87852,,PIAGGIO,X8
+Motos,Occasion,3300000,Grand-Dakar,Dakar,1,Ref. 87780,2013.0,YAMAHA,1000cm3
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 87789,2011.0,YAMAHA,X-city-250
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 87455,2005.0,KTM,640
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 87457,,HONDA,SHI
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 87459,2007.0,HONDA,HONDA-JAZZ
+Motos,Occasion,200000,Grand-Dakar,Dakar,0,Ref. 87483,,PIAGGIO,1050 Skipper
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 87486,2000.0,YAMAHA,Faser
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 87499,,KYMCO,ET-125
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 87389,2003.0,YAMAHA,TDM
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 87390,2004.0,SUZUKI,QUAD-LTZ-400
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 87442,2008.0,TRIUMPH,1050
+Motos,Occasion,900000,Grand-Dakar,Dakar,1,Ref. 87445,,HONDA,Pantheon-150cm3
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 87454,2009.0,APRILIA,Leonardo
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 87366,,PIAGGIO,X9
+Motos,Occasion,325000,Grand-Dakar,Dakar,0,Ref. 87367,,PIAGGIO,1050 Skipper
+Motos,Occasion,375000,Grand-Dakar,Dakar,0,Ref. 87368,,PIAGGIO,1050 Skipper
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 87369,,PIAGGIO,1050 Skipper
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 87370,2012.0,YAMAHA,X-city-250
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 87371,2010.0,YAMAHA,X-city-250
+Motos,Occasion,6500000,Grand-Dakar,Dakar,0,Ref. 87372,2011.0,YAMAHA,X-Max
+Motos,Occasion,2200000,Grand-Dakar,Dakar,0,Ref. 86714,,TRIUMPH,Stree Triple
+Motos,Occasion,140000,Grand-Dakar,Dakar,0,Ref. 86717,,MBK,Stunt
+Motos,Occasion,320000,Grand-Dakar,Dakar,0,Ref. 86718,2009.0,GILERA,Runner
+Motos,Occasion,3100000,Grand-Dakar,Dakar,0,Ref. 86719,2010.0,YAMAHA,T-Max
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 86720,2010.0,KAWASAKI,Z1000
+Motos,Occasion,2350000,Grand-Dakar,Dakar,0,Ref. 86721,2011.0,KAWASAKI,Z 750
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 86722,2008.0,HONDA,Sh 300i
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 86687,1999.0,SUZUKI,GT-450
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 86690,2008.0,TRIUMPH,1050
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 86234,,PIAGGIO,X9
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 86236,,APRILIA,Sportcity
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 86205,2004.0,YAMAHA,majesty-250cm3
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 86206,2004.0,YAMAHA,majesty-250cm3
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 86207,,GILERA,Nexus
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 86208,,APRILIA,Leonardo
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 85947,2009.0,PIAGGIO,X8
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 85984,,YAMAHA,Majesti
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 85944,2010.0,MBK,Stunt
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 85945,2011.0,PIAGGIO,Vespa
+Motos,Occasion,275000,Grand-Dakar,Dakar,0,Ref. 85946,2010.0,MBK,Stunt
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 85809,2012.0,KTM,jakarta
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 85723,2008.0,SUZUKI,650 competition
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 85654,2010.0,PIAGGIO,X9
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 85566,,HONDA,125-R
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 85567,,HONDA,Arobase-150
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 85568,,YAMAHA,Majesti
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 85569,,YAMAHA,XT
+Motos,Occasion,4000000,Grand-Dakar,Dakar,0,Ref. 85570,2012.0,YAMAHA,T-Max
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 85571,,GILERA,Runner
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 85572,,YAMAHA,Majesti
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 85573,2012.0,HONDA,INTEGRA-700
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 85574,,DAELIM,125cc
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 84173,2002.0,MBK,Booster
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 84174,2002.0,HONDA,600XR
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 84188,,PIAGGIO,1050 Skipper
+Motos,Occasion,200000,Grand-Dakar,Dakar,0,Ref. 84189,,PIAGGIO,Zip
+Motos,Occasion,950000,Grand-Dakar,Dakar,1,Ref. 84239,2009.0,YAMAHA,YBR
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 84272,,PIAGGIO,MP3
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 84273,2008.0,PIAGGIO,MP3
+Motos,Occasion,3500000,Grand-Dakar,Dakar,0,Ref. 84274,2006.0,SUZUKI,gsxr
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 84080,,HONDA,HONDA-JAZZ
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 84081,2011.0,MBK,Stunt
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 84083,2010.0,MBK,Stunt
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 84084,,HONDA,Sh 300i
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 84085,2004.0,SUZUKI,gsxr
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 84086,,SUZUKI,gsxr
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 84091,,BMW,R 100 GS
+Motos,Occasion,375000,Grand-Dakar,Dakar,0,Ref. 84096,,PIAGGIO,Vespa
+Motos,Occasion,480000,Grand-Dakar,Dakar,0,Ref. 84105,,GILERA,Runner
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 84146,,PIAGGIO,Beverly
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 84155,,SUZUKI,650 competition
+Motos,Occasion,770000,Grand-Dakar,Dakar,0,Ref. 84165,2006.0,PIAGGIO,X9
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 83915,2010.0,TRIUMPH,Stree Triple
+Motos,Occasion,300000,Grand-Dakar,Dakar,0,Ref. 83832,2006.0,YAMAHA,Majesti
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 83839,2011.0,PIAGGIO,1050 Skipper
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 83840,2011.0,YAMAHA,XC
+Motos,Occasion,850000,Grand-Dakar,Dakar,0,Ref. 83853,2003.0,HONDA,FORESIGNT
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 83854,,YAMAHA,majesty-250cm3
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 83856,2008.0,KAWASAKI,ER6-N
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 83459,,PIAGGIO,Typhoon
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 83460,,SUZUKI,QUAD-LTZ-400
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 83461,2008.0,YAMAHA,r6
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 83462,2008.0,YAMAHA,450-YFZ
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 83463,2009.0,YAMAHA,450-YFZ
+Motos,Occasion,2000000,Grand-Dakar,Dakar,0,Ref. 83464,2008.0,YAMAHA,yfz-450
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 83465,2009.0,YAMAHA,yfz-450
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 83466,2009.0,YAMAHA,RAPTOR-350
+Motos,Occasion,1200000,Grand-Dakar,Dakar,1,Ref. 83467,2009.0,YAMAHA,RAPTOR-350
+Motos,Occasion,2000000,Grand-Dakar,Dakar,1,Ref. 83468,2012.0,YAMAHA,Raptor
+Motos,Occasion,2750000,Grand-Dakar,Dakar,0,Ref. 83476,2010.0,KAWASAKI,Z750
+Motos,Occasion,2700000,Grand-Dakar,Dakar,0,Ref. 83478,2009.0,KAWASAKI,Z1000
+Motos,Occasion,4000000,Grand-Dakar,Dakar,0,Ref. 83479,2011.0,BMW,K1300R
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 83481,2012.0,BUELL,1125r
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 83318,2006.0,APRILIA,Leonardo
+Motos,Occasion,370000,Grand-Dakar,Dakar,0,Ref. 83392,2007.0,PIAGGIO,Liberty
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 83424,,YAMAHA,Majesti
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 83265,2008.0,SUZUKI,450-LTR
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 83266,,YAMAHA,XTE-600
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 83267,,YAMAHA,XTE-600
+Motos,Occasion,2900000,Grand-Dakar,Dakar,0,Ref. 83268,2010.0,YAMAHA,T-Max
+Motos,Occasion,2800000,Grand-Dakar,Dakar,0,Ref. 83269,2005.0,KTM,950-ADVENTURE
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 83270,2003.0,YAMAHA,TTR-250
+Motos,Occasion,2400000,Grand-Dakar,Dakar,0,Ref. 83271,2008.0,YAMAHA,250-BEAR-TRACKER
+Motos,Occasion,2700000,Grand-Dakar,Dakar,0,Ref. 83274,,YAMAHA,T-Max
+Motos,Occasion,2400000,Grand-Dakar,Dakar,0,Ref. 83275,2007.0,YAMAHA,450-WRF
+Motos,Occasion,2200000,Grand-Dakar,Dakar,0,Ref. 83276,2006.0,HONDA,CRF-450-HM
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 83277,,YAMAHA,XTE-600
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 83278,,YAMAHA,600-TTR-BELGARDA
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 83280,,KTM,950-ADVENTURE
+Motos,Occasion,3600000,Grand-Dakar,Dakar,0,Ref. 83281,,YAMAHA,RAPTOR-700
+Motos,Occasion,3600000,Grand-Dakar,Dakar,0,Ref. 83282,,APRILIA,750-DORSO-DURO
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 83283,,KTM,690-SMCR
+Motos,Occasion,3000000,Grand-Dakar,Dakar,0,Ref. 83284,,BMW,GS1150
+Motos,Occasion,2300000,Grand-Dakar,Dakar,0,Ref. 83285,,YAMAHA,660-TENERE
+Motos,Occasion,3300000,Grand-Dakar,Dakar,0,Ref. 83286,,APRILIA,750-SHIVER
+Motos,Occasion,3300000,Grand-Dakar,Dakar,0,Ref. 83287,,HUSQVARNA,sm 610
+Motos,Occasion,2900000,Grand-Dakar,Dakar,0,Ref. 83288,,YAMAHA,RAPTOR-350
+Motos,Occasion,1100000,Grand-Dakar,Dakar,0,Ref. 83289,,SUZUKI,DR-650-DJEBEL
+Motos,Occasion,3650000,Grand-Dakar,Dakar,0,Ref. 83290,,BMW,GS-1200
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 83291,,SUZUKI,650-V-STORM
+Motos,Occasion,2300000,Grand-Dakar,Dakar,0,Ref. 83292,,YAMAHA,TTR-600
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 83293,,YAMAHA,XTE-600
+Motos,Occasion,2300000,Grand-Dakar,Dakar,0,Ref. 83299,2008.0,HUSQVARNA,510 SMR
+Motos,Occasion,1800000,Grand-Dakar,Dakar,0,Ref. 83300,2010.0,HUSQVARNA,510 SMR
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 83303,2002.0,PIAGGIO,Liberty
+Motos,Occasion,150000,Grand-Dakar,Dakar,0,Ref. 83307,,MBK,Booster
+Motos,Occasion,850000,Grand-Dakar,Dakar,0,Ref. 83310,2008.0,MBK,Booster
+Motos,Occasion,170000,Grand-Dakar,Dakar,0,Ref. 83311,2009.0,MBK,Nitro
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 83176,2015.0,PIAGGIO,MP3
+Motos,Occasion,1500000,Grand-Dakar,Dakar,1,Ref. 83177,2015.0,PIAGGIO,MP3
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 82911,1998.0,YAMAHA,Diversion
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 82916,,KYMCO,Xciting 500 cc
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 82917,,KYMCO,Xciting 500cc
+Motos,Occasion,100000,Grand-Dakar,Dakar,0,Ref. 82961,,MBK,Nitro
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 82962,,YAMAHA,Majesti
+Motos,Occasion,475500,Grand-Dakar,Dakar,0,Ref. 82964,2010.0,CAGIVA,routuier
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 82814,2010.0,GILERA,Runner
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 82815,,YAMAHA,TENERE-600
+Motos,Occasion,150000,Grand-Dakar,Dakar,0,Ref. 82816,,SUZUKI,DR-650-DJEBEL
+Motos,Occasion,975000,Grand-Dakar,Dakar,0,Ref. 82823,2005.0,PIAGGIO,X9
+Motos,Occasion,425000,Grand-Dakar,Dakar,0,Ref. 82824,2011.0,YAMAHA,nar
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 82825,,PIAGGIO,Liberty
+Motos,Occasion,4800000,Grand-Dakar,Dakar,0,Ref. 82826,2004.0,KAWASAKI,Ninja
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 82705,,YAMAHA,cygnus
+Motos,Occasion,325000,Grand-Dakar,Dakar,0,Ref. 82706,2014.0,PIAGGIO,Zip
+Motos,Occasion,1000000,Grand-Dakar,Dakar,0,Ref. 82707,2012.0,SUZUKI,125 EN
+Motos,Occasion,200000,Grand-Dakar,Dakar,0,Ref. 82709,,PIAGGIO,Liberty
+Motos,Occasion,1800000,Grand-Dakar,Dakar,1,Ref. 82710,,GILERA,GP-800
+Motos,Occasion,350000,Grand-Dakar,Dakar,1,Ref. 82711,,GILERA,Runner
+Motos,Occasion,325000,Grand-Dakar,Dakar,1,Ref. 82712,,GILERA,Stalker-kat
+Motos,Occasion,325000,Grand-Dakar,Dakar,1,Ref. 82713,2014.0,YAMAHA,Aerox-Nitro
+Motos,Occasion,390000,Grand-Dakar,Dakar,1,Ref. 82714,2014.0,PIAGGIO,Liberty
+Motos,Occasion,300000,Grand-Dakar,Dakar,1,Ref. 82715,2015.0,PIAGGIO,Liberty
+Motos,Occasion,600000,Grand-Dakar,Dakar,1,Ref. 82716,,GILERA,Nexus
+Motos,Occasion,450000,Grand-Dakar,Dakar,1,Ref. 82717,,PIAGGIO,Vespa
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 82718,2016.0,PIAGGIO,Typoon
+Motos,Occasion,400000,Grand-Dakar,Dakar,1,Ref. 82719,,PIAGGIO,Typoon
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 82768,,YAMAHA,Majesti
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 82594,,HONDA,Africa Twin
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 82643,,MBK,Stunt
+Motos,Occasion,200000,Grand-Dakar,Dakar,0,Ref. 82646,,MBK,Booster
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 82649,1994.0,BMW,R 100 GS
+Motos,Occasion,1450000,Grand-Dakar,Dakar,0,Ref. 82354,,PIAGGIO,Beverly
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 82355,,PIAGGIO,1050 Skipper
+Motos,Occasion,675000,Grand-Dakar,Dakar,0,Ref. 82356,,PIAGGIO,Liberty
+Motos,Occasion,1600000,Grand-Dakar,Dakar,0,Ref. 82417,1991.0,HONDA,Africa Twin
+Motos,Occasion,750000,Grand-Dakar,Dakar,0,Ref. 82037,2010.0,SUZUKI,125 EN
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 82092,,PIAGGIO,Hexagon
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 82093,,PIAGGIO,Hexagon
+Motos,Occasion,275000,Grand-Dakar,Dakar,0,Ref. 82095,,PIAGGIO,Liberty
+Motos,Occasion,200000,Grand-Dakar,Dakar,0,Ref. 82096,,PIAGGIO,Free
+Motos,Occasion,7500000,Grand-Dakar,Dakar,0,Ref. 82099,2010.0,KTM,990
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 82122,1997.0,YAMAHA,TDM
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81946,2009.0,TRIUMPH,Triple
+Motos,Occasion,2500000,Grand-Dakar,Dakar,0,Ref. 81947,2009.0,KAWASAKI,Z750
+Motos,Occasion,2800000,Grand-Dakar,Dakar,0,Ref. 81948,2008.0,KAWASAKI,Ninja
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 81996,,HONDA,Dominator
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 81998,,SUZUKI,Burgman
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 81999,,YAMAHA,Majesti
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 82000,,APRILIA,Leonardo
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 82002,,PIAGGIO,X9
+Motos,Occasion,2700000,Grand-Dakar,Dakar,0,Ref. 82004,,TRIUMPH,Stree Triple
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 82005,,PIAGGIO,Beverly
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 81796,,HONDA,Panthéon
+Motos,Occasion,1200000,Grand-Dakar,Dakar,0,Ref. 81798,,YAMAHA,Panthéon
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 81799,,APRILIA,ETX
+Motos,Occasion,350000,Grand-Dakar,Dakar,0,Ref. 81800,,PIAGGIO,Vespa
+Motos,Occasion,800000,Grand-Dakar,Dakar,0,Ref. 81801,2010.0,PEUGEOT,125
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 81802,,PIAGGIO,Liberty
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 81803,,PIAGGIO,Liberty
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 81804,,PIAGGIO,Vespa
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 81805,,PIAGGIO,Liberty
+Motos,Occasion,600000,Grand-Dakar,Dakar,0,Ref. 81806,,PIAGGIO,Liberty
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 81807,,PIAGGIO,Panthéon
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 81808,,PIAGGIO,Vespa
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81809,,PIAGGIO,X9
+Motos,Occasion,1700000,Grand-Dakar,Dakar,0,Ref. 81818,,KAWASAKI,Z 750
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81862,2000.0,PIAGGIO,X9
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81863,2008.0,PIAGGIO,X9
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81864,2008.0,PIAGGIO,X9
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81865,2008.0,PIAGGIO,X9
+Motos,Occasion,1700000,Grand-Dakar,Dakar,0,Ref. 81866,2008.0,GILERA,Nexus
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81867,2003.0,YAMAHA,XC
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81868,2009.0,YAMAHA,SYM
+Motos,Occasion,1300000,Grand-Dakar,Dakar,0,Ref. 81869,2009.0,YAMAHA,X-Max
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81870,2000.0,PIAGGIO,Beverly
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 81871,2003.0,MBK,Majesty
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81872,2000.0,PIAGGIO,Beverly
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81873,2001.0,PIAGGIO,Runner
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81874,2001.0,PIAGGIO,Beverly
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81875,2000.0,PIAGGIO,Beverly
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81876,2000.0,PIAGGIO,Beverly
+Motos,Occasion,900000,Grand-Dakar,Dakar,0,Ref. 81877,2000.0,PIAGGIO,Beverly
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81878,2003.0,YAMAHA,XC
+Motos,Occasion,1500000,Grand-Dakar,Dakar,0,Ref. 81879,2000.0,PIAGGIO,Beverly
+Motos,Occasion,950000,Grand-Dakar,Dakar,0,Ref. 81880,2003.0,YAMAHA,XC
+Motos,Occasion,650000,Grand-Dakar,Dakar,0,Ref. 81881,2003.0,MBK,Majesty
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 81882,,PIAGGIO,Vespa
+Motos,Occasion,550000,Grand-Dakar,Dakar,0,Ref. 81884,,PIAGGIO,1050 Skipper
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 81885,,PIAGGIO,Runner
+Motos,Occasion,400000,Grand-Dakar,Dakar,0,Ref. 81886,,APRILIA,Leonardo
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 81887,,PIAGGIO,Vespa
+Motos,Occasion,500000,Grand-Dakar,Dakar,0,Ref. 81888,,PEUGEOT,125
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 81889,,MBK,Majesty
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 81891,,PIAGGIO,SH
+Motos,Occasion,450000,Grand-Dakar,Dakar,0,Ref. 81892,,MBK,Majesty
+Motos,Occasion,700000,Grand-Dakar,Dakar,0,Ref. 81893,,PIAGGIO,Runner
+Motos,Occasion,250000,Grand-Dakar,Dakar,0,Ref. 81792,,HONDA,VF

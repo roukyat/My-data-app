@@ -1,0 +1,11 @@
+toml
+[theme]
+base = "light"
+primaryColor = "#b08968"
+backgroundColor = "#f6f0e6"
+secondaryBackgroundColor = "#ebe1d1"
+textColor = "#14213d"
+
+[server]
+headless = true
+maxUploadSize = 50
